@@ -212,6 +212,8 @@
         <h2>Solar System Exploration</h2>
         <ul class="calc-list">
           <li data-new="2026-12-08"><a href="https://exoplanet5.github.io/tianwen-2/">TianWen-2</a><span class="desc">3D reconstruction of the descent rehearsal at asteroid Kamoʻoalewa</span></li>
+          <li><a href="ctoc14/">CTOC-14</a><span class="desc">Trajectory Optimization Competition: low-thrust fleet tour of 300 NEAs</span></li>
+          <li><a href="lunarmissions/">LunarMissions Wiki</a><span class="desc">Every object of every lunar launch since 1958, then and now</span></li>
         </ul>
       </div>
 
@@ -244,8 +246,6 @@
       <div class="section">
         <h2>Others</h2>
         <ul class="calc-list">
-          <li><a href="ctoc14/">CTOC-14</a><span class="desc">Trajectory Optimization Competition: low-thrust fleet tour of 300 NEAs</span></li>
-          <li><a href="lunarmissions/">LunarMissions Wiki</a><span class="desc">Every object of every lunar launch since 1958, then and now</span></li>
           <li><a href="nanosat/">NanoSat Wiki</a><span class="desc">Catalog of nanosats and CubeSats up to 12 kg, with orbits</span></li>
         </ul>
       </div>
@@ -263,10 +263,10 @@
         document.querySelector('nav a[onclick="showTab(\'' + id + '\')"]').classList.add('active');
       }
 
-      // Mark entries added in the last 30 days: <li data-new="YYYY-MM-DD">
+      // Mark entries added in the last 14 days: <li data-new="YYYY-MM-DD">
       document.querySelectorAll('li[data-new]').forEach(li => {
         const days = (Date.now() - Date.parse(li.dataset.new)) / 864e5;
-        if (days >= 0 && days < 30) {
+        if (days >= 0 && days < 14) {
           const badge = document.createElement('span');
           badge.className = 'new-badge';
           badge.textContent = 'new';
