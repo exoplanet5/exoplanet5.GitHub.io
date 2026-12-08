@@ -13,6 +13,7 @@
       --link-hover: #555;
       --border: #ddd;
       --bg: #fafafa;
+      --accent: #b4532a;
       color-scheme: light dark;
     }
 
@@ -24,6 +25,7 @@
         --link-hover: #aaa;
         --border: #3a3a3a;
         --bg: #161616;
+        --accent: #e8956a;
       }
     }
 
@@ -127,7 +129,29 @@
     }
 
     .calc-list li {
-      margin-bottom: 0.5em;
+      margin-bottom: 0.85em;
+    }
+
+    .calc-list .desc {
+      display: block;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .new-badge {
+      display: inline-block;
+      margin-left: 0.55em;
+      padding: 0 0.5em;
+      font-size: 0.62rem;
+      font-weight: 600;
+      line-height: 1.6;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      vertical-align: 0.15em;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 999px;
     }
 
     .separator {
@@ -169,53 +193,60 @@
       <div class="section">
         <h2>Astro Calculators</h2>
         <ul class="calc-list">
-          <li><a href="https://zhuoxiaowang-field-rotation-calculator.hf.space/" target="_blank" rel="noopener">Alt-Az tracking specs</a></li>
-          <li><a href="limitingmag/">CCD Limiting Magnitude</a></li>
-          <li><a href="starcounts/">CCD Star Counting</a></li>
+          <li><a href="https://zhuoxiaowang-field-rotation-calculator.hf.space/" target="_blank" rel="noopener">Alt-Az tracking specs</a><span class="desc">Tracking speed, acceleration and field rotation of alt-az telescopes</span></li>
+          <li><a href="limitingmag/">CCD Limiting Magnitude</a><span class="desc">Limiting magnitude, SNR and exposure time for CCD and CMOS imaging</span></li>
+          <li><a href="starcounts/">CCD Star Counting</a><span class="desc">Guide-star availability per sensor from Gaia DR3 star counts</span></li>
         </ul>
       </div>
 
       <div class="section">
         <h2>Astro Wiki</h2>
         <ul class="calc-list">
-          <li><a href="spectral-line-wiki/">Spectral Line Wiki</a></li>
+          <li data-new="2026-11-24"><a href="spectral-line-wiki/">Spectral Line Wiki</a><span class="desc">Precise wavelengths of atomic, airglow, solar and telluric lines</span></li>
         </ul>
       </div>
     </div>
 
     <div id="tab-aerospace" class="tab-content">
       <div class="section">
+        <h2>Solar System Exploration</h2>
+        <ul class="calc-list">
+          <li data-new="2026-12-08"><a href="https://exoplanet5.github.io/tianwen-2/">TianWen-2</a><span class="desc">3D reconstruction of the descent rehearsal at asteroid Kamoʻoalewa</span></li>
+        </ul>
+      </div>
+
+      <div class="section">
         <h2>SDA &middot; Space Domain Awareness</h2>
         <ul class="calc-list">
-          <li><a href="artsatsneocp/">Artsats from NEOCP</a></li>
-          <li><a href="https://zhuoxiaowang-above-geo-artsat-catalog.static.hf.space/index.html" target="_blank" rel="noopener">High Orbit ArtSat</a></li>
-          <li><a href="beyondgeo/">BeyondGEO Wiki</a></li>
-          <li><a href="https://zhuoxiaowang-hpop.hf.space/" target="_blank" rel="noopener">HPOP for Cislunar</a></li>
+          <li><a href="artsatsneocp/">Artsats from NEOCP</a><span class="desc">Artificial objects posted to the NEO Confirmation Page, identified or not</span></li>
+          <li><a href="https://zhuoxiaowang-above-geo-artsat-catalog.static.hf.space/index.html" target="_blank" rel="noopener">High Orbit ArtSat</a><span class="desc">Statistics of artsats with apogee above GEO, from Bill Gray's TLEs</span></li>
+          <li><a href="beyondgeo/">BeyondGEO Wiki</a><span class="desc">Where the upper stages of lunar and deep-space missions are now</span></li>
+          <li><a href="https://zhuoxiaowang-hpop.hf.space/" target="_blank" rel="noopener">HPOP for Cislunar</a><span class="desc">High-precision orbit propagation and ephemerides for cislunar spacecraft</span></li>
         </ul>
       </div>
 
       <div class="section">
         <h2>Launch and Reentry</h2>
         <ul class="calc-list">
-          <li><a href="Starship-IFT14/">Starship IFT-14</a></li>
-          <li><a href="Starship-FLT15/">Starship FLT-15</a></li>
-          <li><a href="ZhuQue/">ZhuQue</a></li>
-          <li><a href="MMX/">MMX</a></li>
-          <li><a href="CZ-8A/">CZ-8A</a></li>
-          <li><a href="CZ-6A/">CZ-6A</a></li>
-          <li><a href="CZ-2D/">CZ-2D</a></li>
-          <li><a href="CERES-2/">CERES-2</a></li>
-          <li><a href="shenzhou-reentry/">Shenzhou Reentry</a></li>
-          <li><a href="https://zhuoxiaowang-lunar-launch-window.static.hf.space" target="_blank" rel="noopener">Lunar Launch Window</a></li>
+          <li><a href="Starship-IFT14/">Starship IFT-14</a><span class="desc">First orbital flight, trajectory fitted to the hazard-area warnings</span></li>
+          <li data-new="2026-11-13"><a href="Starship-FLT15/">Starship FLT-15</a><span class="desc">Booster catch, 14 orbits and the first ship catch at Starbase</span></li>
+          <li><a href="ZhuQue/">ZhuQue</a><span class="desc">LandSpace launches with a sunlit-plume (twilight jellyfish) forecast</span></li>
+          <li><a href="MMX/">MMX</a><span class="desc">Earth departure of the Mars probe, with RA/Dec against the stars</span></li>
+          <li data-new="2026-11-24"><a href="CZ-8A/">CZ-8A</a><span class="desc">SatNet launches from Hainan: ascent, long coast and apogee burn</span></li>
+          <li><a href="CZ-6A/">CZ-6A</a><span class="desc">Launch profiles, starting with the Yaogan-50 03 reconstruction</span></li>
+          <li data-new="2026-11-13"><a href="CZ-2D/">CZ-2D</a><span class="desc">Taiyuan and Jiuquan launches, with the dawn twilight plume</span></li>
+          <li data-new="2026-11-13"><a href="CERES-2/">CERES-2</a><span class="desc">Y3 from Jiuquan: ascent fitted to the NOTAM zones and twilight jelly</span></li>
+          <li><a href="shenzhou-reentry/">Shenzhou Reentry</a><span class="desc">Deorbit, plasma trail, parachutes and touchdown at Dongfeng</span></li>
+          <li><a href="https://zhuoxiaowang-lunar-launch-window.static.hf.space" target="_blank" rel="noopener">Lunar Launch Window</a><span class="desc">Daily launch windows and transfer orbits for direct lunar transfer</span></li>
         </ul>
       </div>
 
       <div class="section">
         <h2>Others</h2>
         <ul class="calc-list">
-          <li><a href="ctoc-14/">CTOC-14</a></li>
-          <li><a href="lunarmissions/">LunarMissions Wiki</a></li>
-          <li><a href="nanosat/">NanoSat Wiki</a></li>
+          <li><a href="ctoc14/">CTOC-14</a><span class="desc">Trajectory Optimization Competition: low-thrust fleet tour of 300 NEAs</span></li>
+          <li><a href="lunarmissions/">LunarMissions Wiki</a><span class="desc">Every object of every lunar launch since 1958, then and now</span></li>
+          <li><a href="nanosat/">NanoSat Wiki</a><span class="desc">Catalog of nanosats and CubeSats up to 12 kg, with orbits</span></li>
         </ul>
       </div>
     </div>
@@ -231,6 +262,17 @@
         document.getElementById('tab-' + id).classList.add('active');
         document.querySelector('nav a[onclick="showTab(\'' + id + '\')"]').classList.add('active');
       }
+
+      // Mark entries added in the last 30 days: <li data-new="YYYY-MM-DD">
+      document.querySelectorAll('li[data-new]').forEach(li => {
+        const days = (Date.now() - Date.parse(li.dataset.new)) / 864e5;
+        if (days >= 0 && days < 30) {
+          const badge = document.createElement('span');
+          badge.className = 'new-badge';
+          badge.textContent = 'new';
+          li.querySelector('a').after(badge);
+        }
+      });
     </script>
   </main>
 </body>
