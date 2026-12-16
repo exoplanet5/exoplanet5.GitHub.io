@@ -157,79 +157,67 @@ Date (UTC) HH:MM   RA             Dec           delta  r     elong  mag  "/min  
 <!-- hamfit:A11IR2V_2026_10_24 -->
 <hr>
 <a name="drift"></a>
-<h2>All 8 nights with a drifting sunlight push</h2>
+<h2>One orbit for all 8 nights: the push of sunlight</h2>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-find_orb fits one constant radiation pressure, straight from the Sun. For A11IR2V + C46XZL1 + C46YDL1 + C46YNX1 + C46ZH61 that is not enough: the push is tilted, and it changes slowly. Even the best constant push in any direction leaves 213&Prime;. Here it may drift: a random walk of 0.8 m&sup2;/kg
-per &radic;day in each of three components (along the Sun line, and two across it). Forces: Earth gravity 8&times;8, Sun, Moon,
-sunlight with the Earth's shadow.
+find_orb fits one constant radiation pressure, straight from the Sun. For A11IR2V + C46XZL1 + C46YDL1 + C46YNX1 + C46ZH61 that is not enough. In this fit the push may be tilted and may change. It is given
+like find_orb's AMR, in m&sup2;/kg. The Sun line is the straight line from the Sun through the object; it turns by about 1&deg; a day along the ecliptic. Forces: the Earth's
+gravity (8&times;8), Sun, Moon, direct sunlight, sunlight reflected by the Earth (taken at its expected size, which these nights do not test), the Earth's heat, very thin air, and the Earth's shadow with its true outline.
 </p>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Result:</b> 73 of 73 observations, 1.2&Prime; rms (0.17&Prime; across the direction of motion; along it,
-exposure timing errors of up to 1&nbsp;s count for 2&ndash;3&Prime;). The push stays between 30 and 36 m&sup2;/kg and within
-3&deg; of the Sun line. Orbit at 2026 Dec 7.0 TDB: i&nbsp;=&nbsp;35.18&deg;, &Omega;&nbsp;=&nbsp;25.10&deg;, e&nbsp;=&nbsp;0.7822,
-P&nbsp;=&nbsp;1.0206&nbsp;d, q&nbsp;=&nbsp;9,328&nbsp;km, Q&nbsp;=&nbsp;76,308&nbsp;km.
+<b>Result:</b> 73 of 73 observations, 1.4&Prime; rms (0.16&Prime; across the direction of motion; along it, a timing error of one second
+counts for 2.1&ndash;3.0&Prime;, and the times of station 703 scatter by about a second). The push is 33.2-33.4 m&sup2;/kg, straight from the Sun within its error. Its average, 33.28 &plusmn; 0.06, shows no slow change. On top of it the push changes irregularly, by about 1% from one revolution to the next. How exactly it does so these nights do not tell: fast changes and a slow once-per-revolution one fit about equally well. One strictly constant push, in the best direction and with the small forces at their expected sizes, leaves 181&Prime;.
 </p>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Each night left out in turn and predicted from the others</b> (arcsec, observed minus predicted &plusmn; expected error; first station of each night):
+Orbit at 2026 Dec 12.0 TDB: i&nbsp;=&nbsp;35.01&deg;, &Omega;&nbsp;=&nbsp;24.46&deg;, e&nbsp;=&nbsp;0.7781, P&nbsp;=&nbsp;1.0190&nbsp;d, q&nbsp;=&nbsp;9,493&nbsp;km, Q&nbsp;=&nbsp;76,053&nbsp;km.
+The Moon, the Sun and the push change these elements from week to week, so orbits quoted for other dates differ.
+</p>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+<b>The push, averaged over one revolution</b> (&plusmn;1&sigma;, the irregular changes included). The angles are measured from the Sun line: ahead of it (+) or behind it (&minus;) as it turns along the
+ecliptic, and towards ecliptic north (+) or south (&minus;).
 </p>
 <pre>
-    date  stn  object     along the motion   across
-10/24.14  W68  A11IR2V        +503 &plusmn;606       +169 &plusmn;249  
- 11/1.67  E54  A11IR2V        +150 &plusmn;97         +53 &plusmn;26   
- 11/6.62  E54  A11IR2V        -213 &plusmn;102        -62 &plusmn;25   
- 12/7.23  703  C46XZL1          -4 &plusmn;28          +2 &plusmn;11   
- 12/9.30  703  C46YDL1          -6 &plusmn;8           -2 &plusmn;3    
-12/10.25  703  C46YNX1          +9 &plusmn;8           -0 &plusmn;2    
-12/11.29  703  C46ZH61         -10 &plusmn;7           +2 &plusmn;2    
-12/12.31  I52  C46ZH61         +14 &plusmn;16          +3 &plusmn;3    
+date           size, m&sup2;/kg     ahead/behind, &deg;  north/south, &deg;
+2026 Oct 24   33.34 &plusmn;0.35     -0.05 &plusmn;0.11     -0.01 &plusmn;0.11 
+2026 Oct 30   33.34 &plusmn;0.35     -0.05 &plusmn;0.11     -0.02 &plusmn;0.11 
+2026 Nov 5    33.31 &plusmn;0.35     -0.07 &plusmn;0.11     +0.02 &plusmn;0.11 
+2026 Nov 11   33.26 &plusmn;0.35     -0.07 &plusmn;0.12     +0.04 &plusmn;0.11 
+2026 Nov 17   33.26 &plusmn;0.35     -0.07 &plusmn;0.12     +0.04 &plusmn;0.11 
+2026 Nov 23   33.26 &plusmn;0.35     -0.07 &plusmn;0.11     +0.04 &plusmn;0.11 
+2026 Nov 29   33.25 &plusmn;0.34     -0.07 &plusmn;0.11     +0.05 &plusmn;0.11 
+2026 Dec 5    33.24 &plusmn;0.39     -0.07 &plusmn;0.13     +0.05 &plusmn;0.12 
+2026 Dec 11   33.36 &plusmn;0.35     -0.07 &plusmn;0.12     +0.02 &plusmn;0.11 
 </pre>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-On average the misses are 1.06 (along) and 1.03 (across) times the expected error, so the expected errors can be taken at face value.
+<b>Each night left out in turn and predicted from the others</b> (arcsec, observed minus predicted &plusmn; expected error; first station of each night). An error in the push mostly
+moves the object along one line on the sky; the last column is the miss off that line, the sharper test of a link.
+</p>
+<pre>
+    date  stn  object     along the motion   across          off the line
+10/24.14  W68  A11IR2V        -528 &plusmn;402       -120 &plusmn;101      +12.1 &plusmn;7.5  
+ 11/1.67  E54  A11IR2V        +240 &plusmn;154        +51 &plusmn;32        +0.8 &plusmn;3.0  
+ 11/6.62  E54  A11IR2V        -172 &plusmn;180        -44 &plusmn;44        -2.8 &plusmn;2.9  
+ 12/7.23  703  C46XZL1          +0 &plusmn;57          -1 &plusmn;16        -1.4 &plusmn;2.6  
+ 12/9.30  703  C46YDL1         -11 &plusmn;14          -1 &plusmn;3         +1.3 &plusmn;1.3  
+12/10.25  703  C46YNX1          +8 &plusmn;11          +1 &plusmn;3         -1.3 &plusmn;1.3  
+12/11.29  703  C46ZH61          -9 &plusmn;14          +0 &plusmn;3         +1.9 &plusmn;1.3  
+12/12.31  I52  C46ZH61         +19 &plusmn;26          +2 &plusmn;4         -1.0 &plusmn;1.7  
+</pre>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+Over all station visits the misses are 0.84 (along), 0.61 (across) and 0.94 (off the line) times the expected error (rms), so the expected errors can be taken at face value.
 </p>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>How the nights were linked</b>: nearest night first, each predicted before it was added (with a looser drift of 0.8; the first step also
-holds the starting push fixed, so it can miss by more than its expected error):
+<b>How the nights were linked</b>: starting from the longest night, 12/7, with a push of 35 m&sup2;/kg straight from the Sun; nearest night first, each predicted before it was added, with a looser
+model (a random walk of 0.8 m&sup2;/kg per &radic;day). The first step holds the starting push fixed, so it can miss by more than its expected error.
 </p>
 <pre>
     date  stn  object     gap      along the motion   across
- 12/9.30  703  C46YDL1    2.0 d       +177 &plusmn;191        +35 &plusmn;36   
-12/10.25  703  C46YNX1    1.0 d        +19 &plusmn;25          +5 &plusmn;6    
-12/11.29  703  C46ZH61    1.1 d        -17 &plusmn;16          +4 &plusmn;4    
-12/12.31  I52  C46ZH61    1.0 d        +14 &plusmn;16          +3 &plusmn;3    
- 11/6.62  E54  A11IR2V   30.7 d      +3876 &plusmn;4905      +960 &plusmn;1344 
- 11/1.67  E54  A11IR2V    5.0 d       +319 &plusmn;311       +156 &plusmn;103  
-10/24.14  W68  A11IR2V    8.5 d       +504 &plusmn;606       +167 &plusmn;248  
-</pre>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Push</b> (m&sup2;/kg-equivalent: away from the Sun, and two directions across). This is the smoothest history that fits, not the only one:
-</p>
-<pre>
-2026 Oct 24   +35.1 &plusmn;1.3    +1.1 &plusmn;1.3    +1.0 &plusmn;1.3 
-2026 Oct 25   +35.1 &plusmn;1.0    +0.9 &plusmn;1.0    +1.2 &plusmn;1.1 
-2026 Oct 27   +34.9 &plusmn;0.8    +1.0 &plusmn;0.7    +1.1 &plusmn;0.7 
-2026 Oct 29   +34.4 &plusmn;0.8    +1.0 &plusmn;0.8    +0.5 &plusmn;0.7 
-2026 Oct 31   +33.5 &plusmn;1.0    +0.6 &plusmn;0.8    -0.2 &plusmn;0.8 
-2026 Nov 1    +33.1 &plusmn;1.0    +0.2 &plusmn;0.7    -0.4 &plusmn;0.8 
-2026 Nov 2    +32.9 &plusmn;0.9    -0.5 &plusmn;0.6    -0.5 &plusmn;0.6 
-2026 Nov 5    +33.2 &plusmn;0.9    -1.5 &plusmn;0.7    -0.9 &plusmn;0.6 
-2026 Nov 6    +33.7 &plusmn;1.0    -1.8 &plusmn;0.8    -0.9 &plusmn;0.6 
-2026 Nov 7    +34.2 &plusmn;1.0    -1.6 &plusmn;0.9    -1.3 &plusmn;0.9 
-2026 Nov 10   +35.3 &plusmn;1.0    -0.8 &plusmn;0.9    -1.7 &plusmn;0.9 
-2026 Nov 13   +35.6 &plusmn;0.9    +0.1 &plusmn;0.9    -1.4 &plusmn;0.9 
-2026 Nov 16   +35.3 &plusmn;1.1    +0.8 &plusmn;1.0    -0.8 &plusmn;1.0 
-2026 Nov 19   +34.3 &plusmn;1.2    +1.2 &plusmn;1.1    -0.1 &plusmn;1.1 
-2026 Nov 21   +32.9 &plusmn;1.3    +1.5 &plusmn;1.1    +0.6 &plusmn;1.1 
-2026 Nov 24   +31.4 &plusmn;1.2    +1.4 &plusmn;1.0    +1.0 &plusmn;1.1 
-2026 Nov 27   +30.3 &plusmn;1.0    +1.1 &plusmn;0.9    +1.3 &plusmn;1.0 
-2026 Nov 30   +30.0 &plusmn;0.9    +0.5 &plusmn;0.9    +1.2 &plusmn;0.9 
-2026 Dec 3    +30.4 &plusmn;1.0    -0.1 &plusmn;1.0    +1.0 &plusmn;1.0 
-2026 Dec 6    +32.0 &plusmn;0.9    -0.5 &plusmn;0.8    +0.5 &plusmn;0.7 
-2026 Dec 7    +32.9 &plusmn;0.8    -0.5 &plusmn;0.6    +0.4 &plusmn;0.2 
-2026 Dec 8    +33.7 &plusmn;0.6    -0.2 &plusmn;0.4    -0.4 &plusmn;0.2 
-2026 Dec 9    +34.4 &plusmn;0.7    -0.4 &plusmn;0.3    -0.0 &plusmn;0.1 
-2026 Dec 10   +34.8 &plusmn;0.6    -0.1 &plusmn;0.3    +0.4 &plusmn;0.1 
-2026 Dec 11   +34.5 &plusmn;0.7    -0.6 &plusmn;0.4    -0.2 &plusmn;0.2 
-2026 Dec 12   +35.0 &plusmn;1.0    -0.7 &plusmn;0.8    -0.1 &plusmn;0.7 
+ 12/9.30  703  C46YDL1    2.0 d        +21 &plusmn;162         +8 &plusmn;31   
+12/10.25  703  C46YNX1    1.0 d        +21 &plusmn;29          +5 &plusmn;8    
+12/11.29  703  C46ZH61    1.1 d        -12 &plusmn;23          +4 &plusmn;6    
+12/12.31  I52  C46ZH61    1.0 d        +22 &plusmn;23          +1 &plusmn;5    
+ 11/6.62  E54  A11IR2V   30.7 d      +4890 &plusmn;5117     +1139 &plusmn;1383 
+ 11/1.67  E54  A11IR2V    5.0 d       +158 &plusmn;345        +95 &plusmn;113  
+10/24.14  W68  A11IR2V    8.5 d         -0 &plusmn;556        +26 &plusmn;225  
 </pre>
 <!-- /hamfit -->
 <hr>
