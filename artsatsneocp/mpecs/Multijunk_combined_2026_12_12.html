@@ -159,7 +159,7 @@ Date (UTC) HH:MM   RA             Dec           delta  r     elong  mag  "/min  
 <a name="drift"></a>
 <h2>All 12 nights with a drifting sunlight push</h2>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-find_orb fits one constant radiation pressure, which holds for a few days. Over ZTF10Gd + C46NR81 + CEWWKM2 + C46PP91 + ZTF10HM + LVZ0026 + LVc0037 + C46T5M1 + C46TUT1 + C46XGX1 + C46XTM1 + C46ZW91 the push itself changes: the best constant push, in any direction, misses by 419&Prime;. Here it may drift: a random walk of 0.2 m&sup2;/kg
+find_orb fits one constant radiation pressure, straight from the Sun. For ZTF10Gd + C46NR81 + CEWWKM2 + C46PP91 + ZTF10HM + LVZ0026 + LVc0037 + C46T5M1 + C46TUT1 + C46XGX1 + C46XTM1 + C46ZW91 that is not enough: the push is tilted, and it changes slowly. Even the best constant push in any direction leaves 419&Prime;. Here it may drift: a random walk of 0.2 m&sup2;/kg
 per &radic;day in each of three components (along the Sun line, and two across it). Forces: Earth gravity 8&times;8, Sun, Moon,
 sunlight with the Earth's shadow.
 </p>
@@ -170,72 +170,89 @@ exposure timing errors of up to 1&nbsp;s count for 2&ndash;3&Prime;). The push s
 P&nbsp;=&nbsp;2.9649&nbsp;d, q&nbsp;=&nbsp;23,845&nbsp;km, Q&nbsp;=&nbsp;150,511&nbsp;km.
 </p>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Each night as predicted before it was added</b> (arcsec, observed minus predicted, with the expected error; linked nearest night first):
+<b>Each night left out in turn and predicted from the others</b> (arcsec, observed minus predicted &plusmn; expected error; first station of each night):
 </p>
 <pre>
-   date  stn  object     gap      along the motion   across
+    date  stn  object     along the motion   across
+ 10/6.21  I41  ZTF10Gd          -3 &plusmn;51          +4 &plusmn;27   
+ 10/9.19  703  C46NR81          -2 &plusmn;31          +2 &plusmn;16   
+10/15.19  G96  CEWWKM2         -37 &plusmn;49          -3 &plusmn;15   
+10/16.28  703  C46PP91          +7 &plusmn;4           +5 &plusmn;2    
+ 11/5.21  I41  ZTF10HM         +10 &plusmn;40          +7 &plusmn;15   
+ 11/8.57  O18  LVc0037         -10 &plusmn;11          -1 &plusmn;4    
+ 11/9.28  703  LVc0037          +5 &plusmn;6           +2 &plusmn;2    
+11/11.20  703  C46T5M1         +20 &plusmn;20          +3 &plusmn;6    
+11/12.21  703  C46TUT1          +0 &plusmn;12          -0 &plusmn;4    
+11/30.36  703  C46XGX1         +12 &plusmn;56          -2 &plusmn;5    
+ 12/6.35  703  C46XTM1          +8 &plusmn;40          -3 &plusmn;4    
+12/12.23  703  C46ZW91         -52 &plusmn;92         -16 &plusmn;20   
+</pre>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+On average the misses are 0.71 (along) and 0.71 (across) times the expected error, so the expected errors can be taken at face value.
+</p>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+<b>How the nights were linked</b>: nearest night first, each predicted before it was added (with a looser drift of 0.8; the first step also
+holds the starting push fixed, so it can miss by more than its expected error):
+</p>
+<pre>
+    date  stn  object     gap      along the motion   across
 10/16.28  703  C46PP91    0.9 d        -96 &plusmn;4          +42 &plusmn;2    
-10/9.19  703  C46NR81    6.2 d       -804 &plusmn;690       -183 &plusmn;281  
-10/6.21  I41  ZTF10Gd    3.0 d         -2 &plusmn;200        -13 &plusmn;105  
-11/5.21  I41  ZTF10HM   20.1 d        +25 &plusmn;960       +260 &plusmn;489  
-11/8.57  O18  LVc0037    3.2 d       -114 &plusmn;176        -25 &plusmn;50   
-11/9.28  703  LVc0037    0.7 d         +8 &plusmn;68          +5 &plusmn;18   
+ 10/9.19  703  C46NR81    6.2 d       -804 &plusmn;690       -183 &plusmn;281  
+ 10/6.21  I41  ZTF10Gd    3.0 d         -2 &plusmn;200        -13 &plusmn;105  
+ 11/5.21  I41  ZTF10HM   20.1 d        +25 &plusmn;960       +260 &plusmn;489  
+ 11/8.57  O18  LVc0037    3.2 d       -114 &plusmn;176        -25 &plusmn;50   
+ 11/9.28  703  LVc0037    0.7 d         +8 &plusmn;68          +5 &plusmn;18   
 11/11.20  703  C46T5M1    2.0 d        -49 &plusmn;203         +3 &plusmn;57   
 11/12.21  703  C46TUT1    1.0 d        -11 &plusmn;26          -3 &plusmn;9    
 11/30.36  703  C46XGX1   18.1 d       -849 &plusmn;1538       -19 &plusmn;468  
-12/6.35  703  C46XTM1    6.0 d       -108 &plusmn;468        +15 &plusmn;76   
+ 12/6.35  703  C46XTM1    6.0 d       -108 &plusmn;468        +15 &plusmn;76   
 12/12.23  703  C46ZW91    6.1 d        -43 &plusmn;367         -7 &plusmn;76   
 </pre>
 <p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-Leaving each night out of the finished fit and predicting it from the rest gives misses of 0.71 (along) and 0.71 (across) times the
-expected error, so the quoted errors can be taken at face value.
-</p>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Push</b> (m&sup2;/kg-equivalent: away from the Sun, and two directions across; about &plusmn;1 between observed nights).
-This is the smoothest history that fits, not the only one:
+<b>Push</b> (m&sup2;/kg-equivalent: away from the Sun, and two directions across). This is the smoothest history that fits, not the only one:
 </p>
 <pre>
-2026 Oct 6     66.2   -5.7  -10.7
-2026 Oct 7     66.2   -5.7  -10.7
-2026 Oct 8     66.2   -5.8  -10.7
-2026 Oct 9     66.2   -5.7  -10.7
-2026 Oct 10    66.2   -5.8  -10.6
-2026 Oct 12    66.2   -5.9  -10.6
-2026 Oct 14    66.0   -6.2  -10.4
-2026 Oct 15    65.9   -6.1  -10.3
-2026 Oct 16    65.7   -6.1  -10.3
-2026 Oct 17    65.7   -6.3  -10.4
-2026 Oct 19    65.6   -6.7  -10.3
-2026 Oct 22    65.6   -7.0  -10.2
-2026 Oct 25    65.6   -7.3  -10.0
-2026 Oct 27    65.5   -7.6  -10.0
-2026 Oct 30    65.4   -8.0   -9.9
-2026 Nov 1     65.2   -8.3   -9.9
-2026 Nov 4     64.8   -8.6   -9.9
-2026 Nov 5     64.8   -8.6   -9.9
-2026 Nov 6     64.5   -8.6   -9.9
-2026 Nov 7     64.4   -8.9   -9.9
-2026 Nov 8     64.4   -9.0   -9.9
-2026 Nov 9     64.2   -9.0   -9.8
-2026 Nov 10    64.1   -9.3   -9.9
-2026 Nov 11    64.1   -9.2   -9.8
-2026 Nov 12    63.9   -9.2   -9.7
-2026 Nov 13    63.8   -9.4   -9.9
-2026 Nov 15    63.6   -9.5  -10.0
-2026 Nov 18    63.5   -9.7  -10.0
-2026 Nov 21    63.3   -9.9  -10.0
-2026 Nov 24    63.2  -10.1   -9.9
-2026 Nov 26    63.1  -10.3   -9.9
-2026 Nov 29    63.0  -10.4   -9.9
-2026 Nov 30    62.9  -10.4   -9.9
-2026 Dec 1     62.7  -10.5  -10.0
-2026 Dec 3     62.7  -10.4  -10.0
-2026 Dec 5     62.8  -10.5  -10.0
-2026 Dec 6     62.7  -10.5   -9.9
-2026 Dec 7     62.6  -10.5   -9.9
-2026 Dec 9     62.7  -10.5   -9.9
-2026 Dec 11    62.7  -10.5   -9.9
-2026 Dec 12    62.7  -10.6   -9.7
+2026 Oct 6    +66.2 &plusmn;0.3    -5.7 &plusmn;0.3   -10.7 &plusmn;0.2 
+2026 Oct 7    +66.2 &plusmn;0.2    -5.7 &plusmn;0.2   -10.7 &plusmn;0.1 
+2026 Oct 8    +66.2 &plusmn;0.2    -5.8 &plusmn;0.2   -10.7 &plusmn;0.2 
+2026 Oct 9    +66.2 &plusmn;0.2    -5.7 &plusmn;0.2   -10.7 &plusmn;0.2 
+2026 Oct 10   +66.2 &plusmn;0.2    -5.8 &plusmn;0.2   -10.6 &plusmn;0.2 
+2026 Oct 12   +66.2 &plusmn;0.1    -5.9 &plusmn;0.2   -10.6 &plusmn;0.2 
+2026 Oct 14   +66.0 &plusmn;0.2    -6.2 &plusmn;0.2   -10.4 &plusmn;0.2 
+2026 Oct 15   +65.9 &plusmn;0.2    -6.1 &plusmn;0.2   -10.3 &plusmn;0.2 
+2026 Oct 16   +65.7 &plusmn;0.2    -6.1 &plusmn;0.2   -10.3 &plusmn;0.2 
+2026 Oct 17   +65.7 &plusmn;0.3    -6.3 &plusmn;0.2   -10.4 &plusmn;0.2 
+2026 Oct 19   +65.6 &plusmn;0.3    -6.7 &plusmn;0.2   -10.3 &plusmn;0.2 
+2026 Oct 22   +65.6 &plusmn;0.3    -7.0 &plusmn;0.2   -10.2 &plusmn;0.2 
+2026 Oct 25   +65.6 &plusmn;0.2    -7.3 &plusmn;0.2   -10.0 &plusmn;0.2 
+2026 Oct 27   +65.5 &plusmn;0.2    -7.6 &plusmn;0.2   -10.0 &plusmn;0.2 
+2026 Oct 30   +65.4 &plusmn;0.3    -8.0 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Nov 1    +65.2 &plusmn;0.3    -8.3 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Nov 4    +64.8 &plusmn;0.2    -8.6 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Nov 5    +64.8 &plusmn;0.2    -8.6 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Nov 6    +64.5 &plusmn;0.2    -8.6 &plusmn;0.1    -9.9 &plusmn;0.1 
+2026 Nov 7    +64.4 &plusmn;0.1    -8.9 &plusmn;0.1    -9.9 &plusmn;0.1 
+2026 Nov 8    +64.4 &plusmn;0.1    -9.0 &plusmn;0.1    -9.9 &plusmn;0.1 
+2026 Nov 9    +64.2 &plusmn;0.1    -9.0 &plusmn;0.1    -9.8 &plusmn;0.1 
+2026 Nov 10   +64.1 &plusmn;0.1    -9.3 &plusmn;0.1    -9.9 &plusmn;0.1 
+2026 Nov 11   +64.1 &plusmn;0.1    -9.2 &plusmn;0.1    -9.8 &plusmn;0.0 
+2026 Nov 12   +63.9 &plusmn;0.2    -9.2 &plusmn;0.2    -9.7 &plusmn;0.1 
+2026 Nov 13   +63.8 &plusmn;0.2    -9.4 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Nov 15   +63.6 &plusmn;0.3    -9.5 &plusmn;0.3   -10.0 &plusmn;0.2 
+2026 Nov 18   +63.5 &plusmn;0.3    -9.7 &plusmn;0.3   -10.0 &plusmn;0.2 
+2026 Nov 21   +63.3 &plusmn;0.3    -9.9 &plusmn;0.2   -10.0 &plusmn;0.2 
+2026 Nov 24   +63.2 &plusmn;0.3   -10.1 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Nov 26   +63.1 &plusmn;0.3   -10.3 &plusmn;0.3    -9.9 &plusmn;0.2 
+2026 Nov 29   +63.0 &plusmn;0.3   -10.4 &plusmn;0.3    -9.9 &plusmn;0.2 
+2026 Nov 30   +62.9 &plusmn;0.2   -10.4 &plusmn;0.2    -9.9 &plusmn;0.2 
+2026 Dec 1    +62.7 &plusmn;0.2   -10.5 &plusmn;0.2   -10.0 &plusmn;0.2 
+2026 Dec 3    +62.7 &plusmn;0.2   -10.4 &plusmn;0.2   -10.0 &plusmn;0.2 
+2026 Dec 5    +62.8 &plusmn;0.2   -10.5 &plusmn;0.2   -10.0 &plusmn;0.1 
+2026 Dec 6    +62.7 &plusmn;0.2   -10.5 &plusmn;0.2    -9.9 &plusmn;0.1 
+2026 Dec 7    +62.6 &plusmn;0.2   -10.5 &plusmn;0.2    -9.9 &plusmn;0.1 
+2026 Dec 9    +62.7 &plusmn;0.2   -10.5 &plusmn;0.2    -9.9 &plusmn;0.1 
+2026 Dec 11   +62.7 &plusmn;0.2   -10.5 &plusmn;0.2    -9.9 &plusmn;0.1 
+2026 Dec 12   +62.7 &plusmn;0.3   -10.6 &plusmn;0.3    -9.7 &plusmn;0.2 
 </pre>
 <!-- /hamfit -->
 <hr>
