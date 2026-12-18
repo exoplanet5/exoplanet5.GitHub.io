@@ -16,6 +16,13 @@
 <p><i> <a href="https://www.projectpluto.com/mpec_xpl.htm"> Click here for an
    explanation of pseudo-MPECs </a> </i> </p>
 
+<!-- hamfit-link:Multijunk_2026_09_13 -->
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em; border-left: 3px solid #999; padding-left: 0.8em;">
+This page is find_orb's fit of the observations listed here and of no others. One orbit joins every night of this object from 2026 Sep 13 on,
+in a fit where the push of sunlight may be tilted and may change:
+<a href="Multijunk_combined_2026_09_13.html"><b>joint orbit</b></a> (elements, residuals, ephemeris, and the push with its tests).
+</p>
+<!-- /hamfit-link -->
 <ul>
 <li> <a href="#ast"> Astrometry </a> </li>
 <li> <a href="#stations"> Observing stations </a> </li>
@@ -133,88 +140,6 @@ Date (UTC) HH:MM   RA             Dec           delta  r     elong  mag  "/min  
 2026 12 18 07:57  04 36 11.903   +26 09 42.88  134693 .98489 164.7 18.7  85.626  80.6 
 2026 12 18 08:07  04 37 15.211   +26 12 03.13  134621 .98489 164.9 18.7  85.715  80.8 
 </pre>
-<!-- hamfit:Multijunk_2026_09_13 -->
-<hr>
-<a name="drift"></a>
-<h2>One orbit for all 16 nights: the push of sunlight</h2>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-find_orb fits one constant radiation pressure, straight from the Sun. For C46JM91 + A11H0cX + C46M3W1 + ZTF10Gd + C46NR81 + CEWWKM2 + C46PP91 + ZTF10HM + LVZ0026 + LVc0037 + C46T5M1 + C46TUT1 + C46XGX1 + C46XTM1 + C46ZW91 + C4723F1 that is not enough. In this fit the push may be tilted and may change. It is given
-like find_orb's AMR, in m&sup2;/kg. The Sun line is the straight line from the Sun through the object; it turns by about 1&deg; a day along the ecliptic. Forces: the Earth's
-gravity (8&times;8), Sun, Moon, direct sunlight, sunlight reflected by the Earth (fitted at 1.26 &plusmn; 0.22 of its expected size, which also absorbs other small effects), the Earth's heat, very thin air, and the Earth's shadow with its true outline.
-</p>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Result:</b> 186 of 186 observations, 0.9&Prime; rms (0.40&Prime; across the direction of motion; along it, a timing error of one second
-counts for 0.6&ndash;1.5&Prime;, and the times of station 703 scatter by about a second). The push grows from 66.6 to 67.2 (about Oct 7) and then falls to 64.2 m&sup2;/kg and its tilt off the Sun line goes from 10.7&deg; to 13.0&deg; (behind the turning Sun line and towards ecliptic south). It changes smoothly over the whole arc; the errors below hold if the change is that smooth. One strictly constant push, in the best direction and with the small forces at their expected sizes, leaves 334&Prime;.
-</p>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-Orbit at 2026 Dec 18.0 TDB: i&nbsp;=&nbsp;27.82&deg;, &Omega;&nbsp;=&nbsp;0.45&deg;, e&nbsp;=&nbsp;0.6665, P&nbsp;=&nbsp;3.0105&nbsp;d, q&nbsp;=&nbsp;29,372&nbsp;km, Q&nbsp;=&nbsp;146,767&nbsp;km.
-The Moon, the Sun and the push change these elements from week to week, so orbits quoted for other dates differ.
-</p>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>The push, averaged over one revolution</b> (&plusmn;1&sigma;). The angles are measured from the Sun line: ahead of it (+) or behind it (&minus;) as it turns along the
-ecliptic, and towards ecliptic north (+) or south (&minus;).
-</p>
-<pre>
-date           size, m&sup2;/kg     ahead/behind, &deg;  north/south, &deg;
-2026 Sep 14   66.57 &plusmn;0.14     -8.61 &plusmn;0.06     -6.52 &plusmn;0.06 
-2026 Sep 26   66.91 &plusmn;0.08     -8.24 &plusmn;0.04     -6.66 &plusmn;0.03 
-2026 Oct 7    67.22 &plusmn;0.05     -8.01 &plusmn;0.03     -6.52 &plusmn;0.01 
-2026 Oct 19   67.00 &plusmn;0.06     -8.45 &plusmn;0.05     -6.20 &plusmn;0.03 
-2026 Oct 31   66.36 &plusmn;0.05     -9.50 &plusmn;0.04     -5.91 &plusmn;0.03 
-2026 Nov 11   65.48 &plusmn;0.04    -10.33 &plusmn;0.02     -6.17 &plusmn;0.01 
-2026 Nov 23   64.81 &plusmn;0.05    -10.65 &plusmn;0.04     -6.95 &plusmn;0.03 
-2026 Dec 5    64.40 &plusmn;0.05    -10.49 &plusmn;0.05     -7.71 &plusmn;0.03 
-2026 Dec 16   64.21 &plusmn;0.11    -10.11 &plusmn;0.10     -8.32 &plusmn;0.08 
-</pre>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>Each night left out in turn and predicted from the others</b> (arcsec, observed minus predicted &plusmn; expected error; first station of each night). An error in the push mostly
-moves the object along one line on the sky; the last column is the miss off that line, the sharper test of a link.
-</p>
-<pre>
-    date  stn  object     along the motion   across          off the line
- 9/13.25  703  C46JM91          +2 &plusmn;9           +2 &plusmn;4         +0.7 &plusmn;2.9  
- 9/16.21  W68  A11H0cX          -2 &plusmn;5           -1 &plusmn;3         -0.3 &plusmn;1.6  
- 9/22.25  703  C46M3W1          +2 &plusmn;10          -4 &plusmn;5         -4.1 &plusmn;3.0  
- 10/6.21  I41  ZTF10Gd         -10 &plusmn;8           -3 &plusmn;3         -0.0 &plusmn;2.2  
- 10/9.19  703  C46NR81          +7 &plusmn;6           +3 &plusmn;3         +1.1 &plusmn;1.9  
-10/15.19  G96  CEWWKM2         -17 &plusmn;14          -6 &plusmn;5         -0.6 &plusmn;3.2  
-10/16.28  703  C46PP91         +10 &plusmn;3           +4 &plusmn;1         +1.0 &plusmn;0.7  
- 11/5.21  I41  ZTF10HM          +7 &plusmn;9           +6 &plusmn;3         +4.2 &plusmn;2.1  
- 11/8.57  O18  LVc0037          -2 &plusmn;3           -1 &plusmn;1         -0.6 &plusmn;0.9  
- 11/9.28  703  LVc0037          +4 &plusmn;4           +2 &plusmn;1         +0.7 &plusmn;0.9  
-11/11.20  703  C46T5M1         +14 &plusmn;12          +3 &plusmn;4         -1.0 &plusmn;1.2  
-11/12.21  703  C46TUT1          -3 &plusmn;4           -2 &plusmn;2         -1.3 &plusmn;1.2  
-11/30.36  703  C46XGX1          -1 &plusmn;14          +0 &plusmn;2         +0.1 &plusmn;1.6  
- 12/6.35  703  C46XTM1          +4 &plusmn;8           -0 &plusmn;1         -0.5 &plusmn;1.1  
-12/12.23  703  C46ZW91          -8 &plusmn;12          -2 &plusmn;3         -0.5 &plusmn;1.8  
-12/18.17  703  C4723F1         +12 &plusmn;37          +5 &plusmn;8         +2.2 &plusmn;3.5  
-</pre>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-Over all station visits the misses are 0.98 (along), 1.23 (across) and 0.96 (off the line) times the expected error (rms), so the expected errors can be taken at face value. The worst night, 10/16, misses by 3.3 times.
-</p>
-<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
-<b>How the nights were linked</b>: starting from the longest night, 10/15, with a push of 65 m&sup2;/kg; nearest night first, each predicted before it was added, with a looser
-model (a random walk of 0.8 m&sup2;/kg per &radic;day). The first step holds the starting push fixed, so it can miss by more than its expected error. Nights marked * were added later: the finished orbit of the unmarked nights predicted them.
-</p>
-<pre>
-    date  stn  object     gap      along the motion   across
-10/16.28  703  C46PP91    0.9 d        +19 &plusmn;5          -16 &plusmn;2    
- 10/9.19  703  C46NR81    6.2 d       -936 &plusmn;609       -240 &plusmn;263  
- 10/6.21  I41  ZTF10Gd    3.0 d        +50 &plusmn;220         -7 &plusmn;111  
- 11/5.21  I41  ZTF10HM   20.1 d       +755 &plusmn;1501      +352 &plusmn;595  
- 11/8.57  O18  LVc0037    3.2 d        -81 &plusmn;218        -15 &plusmn;59   
- 11/9.28  703  LVc0037    0.7 d        +62 &plusmn;74         +20 &plusmn;19   
-11/11.20  703  C46T5M1    2.0 d        -11 &plusmn;210        +13 &plusmn;60   
-11/12.21  703  C46TUT1    1.0 d         -9 &plusmn;26          -1 &plusmn;10   
-11/30.36  703  C46XGX1   18.1 d       -665 &plusmn;1772      +104 &plusmn;473  
- 12/6.35  703  C46XTM1    6.0 d        -80 &plusmn;545        +38 &plusmn;86   
-12/12.23  703  C46ZW91    6.1 d        -50 &plusmn;423         +2 &plusmn;97   
- 9/13.25  703  C46JM91   23.0 d       +521 &plusmn;304       +221 &plusmn;123   *
- 9/16.21  W68  A11H0cX   20.0 d       +416 &plusmn;233       +194 &plusmn;113   *
- 9/22.25  703  C46M3W1   14.0 d       +290 &plusmn;139       +114 &plusmn;53    *
-12/18.17  703  C4723F1    5.4 d        +12 &plusmn;37          +5 &plusmn;8     *
-</pre>
-<!-- /hamfit -->
 <hr>
 <p style="font-family: sans-serif; font-size: 0.9em;">
   <a href="https://www.projectpluto.com/neocp2/mpecs/C4723F1.htm" target="_blank" rel="noopener">Bill Gray&rsquo;s pseudo-MPEC for C4723F1 &rarr;</a><br>
