@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23252c"/>
+      <stop offset="1" stop-color="#121317"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="url(#bg)"/>
+  <path fill="#f3efe6" d="M12.50 15.50 L17.00 15.50 L17.00 47.50 L12.50 47.50 Z M44.00 15.50 L52.50 15.50 L52.50 47.50 L44.00 47.50 Z M12.50 15.50 L20.30 15.50 L33.59 38.13 L32.40 49.40 Z M33.59 38.13 L44.00 15.50 L48.00 15.50 L32.40 49.40 Z M8.50 45.00 L21.00 45.00 L21.00 47.50 L8.50 47.50 Z M40.00 45.00 L56.50 45.00 L56.50 47.50 L40.00 47.50 Z M8.50 15.50 L13.00 15.50 L13.00 18.00 L8.50 18.00 Z M52.00 15.50 L56.50 15.50 L56.50 18.00 L52.00 18.00 Z"/>
+  <path fill="#e8956a" d="M33.59 17.20 L34.72 22.47 L39.99 23.60 L34.72 24.73 L33.59 30.00 L32.45 24.73 L27.19 23.60 L32.45 22.47 Z"/>
+  <rect x="0.6" y="0.6" width="62.8" height="62.8" rx="12.4" fill="none" stroke="#fff" stroke-opacity="0.12" stroke-width="1.2"/>
+</svg>
