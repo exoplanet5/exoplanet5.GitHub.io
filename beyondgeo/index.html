@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Beyond-GEO Missions: Upper-Stage Disposal &amp; Orbit Evolution</title>
 <style>
   :root {
@@ -20,6 +21,36 @@
     --serif: "Iowan Old Style", "Charter", "Source Serif Pro", Georgia, serif;
     --mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
     --sans: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif;
+    --badge-r: #fde2e2;
+    --badge-h: #e2efff;
+    --badge-c: #fff2dc;
+    --badge-w: #ece2ff;
+    --badge-i: #d8d8d8;
+    --badge-i-fg: #555555;
+    --row-w: rgba(122, 85, 193, 0.06);
+    --row-c: rgba(182, 97, 26, 0.06);
+    --row-hover: rgba(31, 89, 196, 0.04);
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.10);
+    color-scheme: light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --fg: #e3e4e6; --muted: #9aa1aa; --bg: #131518; --panel: #1b1e22; --rule: #2e3238;
+      --link: #7fa8ff; --link-hov: #ff9d7f; --warn: #e2a564; --decay: #f09393; --returner: #bea6f5;
+      --code-bg: #23272d; --badge-r: #4a2426; --badge-h: #1d3150; --badge-c: #46331a; --badge-w: #352a52;
+      --badge-i: #34373c; --badge-i-fg: #c9ccd1; --row-w: rgba(190, 166, 245, 0.09);
+      --row-c: rgba(226, 165, 100, 0.09); --row-hover: rgba(127, 168, 255, 0.06);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.5); color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --fg: #e3e4e6; --muted: #9aa1aa; --bg: #131518; --panel: #1b1e22; --rule: #2e3238;
+    --link: #7fa8ff; --link-hov: #ff9d7f; --warn: #e2a564; --decay: #f09393; --returner: #bea6f5;
+    --code-bg: #23272d; --badge-r: #4a2426; --badge-h: #1d3150; --badge-c: #46331a; --badge-w: #352a52;
+    --badge-i: #34373c; --badge-i-fg: #c9ccd1; --row-w: rgba(190, 166, 245, 0.09);
+    --row-c: rgba(226, 165, 100, 0.09); --row-hover: rgba(127, 168, 255, 0.06);
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.5); color-scheme: dark;
   }
   body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--serif); font-size: 16px; line-height: 1.55; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 48px 28px 96px; }
@@ -34,7 +65,7 @@
   table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 13.5px; margin: 12px 0 18px; }
   th, td { text-align: left; padding: 6px 10px; vertical-align: top; border-bottom: 1px solid var(--rule); }
   th { font-weight: 600; color: var(--muted); text-transform: uppercase; font-size: 11.5px; letter-spacing: 0.05em; background: var(--panel); }
-  tr:hover td { background: rgba(31, 89, 196, 0.04); }
+  tr:hover td { background: var(--row-hover); }
   td.col-id { font-family: var(--mono); white-space: nowrap; font-size: 12.5px; }
   td.col-wrap { white-space: normal; min-width: 7ch; }
   td.col-status { min-width: 240px; }
@@ -43,11 +74,11 @@
   a:hover { color: var(--link-hov); border-bottom-color: var(--link-hov); }
   code { font-family: var(--mono); font-size: 12.5px; background: var(--code-bg); padding: 1px 5px; border-radius: 3px; }
   .badge { display: inline-block; font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 9px; vertical-align: middle; }
-  .b-R { background: #fde2e2; color: var(--decay); }
-  .b-H { background: #e2efff; color: var(--link); }
-  .b-C { background: #fff2dc; color: var(--warn); }
-  .b-W { background: #ece2ff; color: var(--returner); }
-  .b-I { background: #d8d8d8; color: #555; }
+  .b-R { background: var(--badge-r); color: var(--decay); }
+  .b-H { background: var(--badge-h); color: var(--link); }
+  .b-C { background: var(--badge-c); color: var(--warn); }
+  .b-W { background: var(--badge-w); color: var(--returner); }
+  .b-I { background: var(--badge-i); color: var(--badge-i-fg); }
   td.col-bucket { white-space: nowrap; font-weight: 600; }
   td.col-bucket .badge { display: block; width: max-content; margin-bottom: 4px; }
   .toc { font-family: var(--sans); font-size: 13px; padding: 14px 18px; background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; margin-bottom: 36px; }
@@ -58,17 +89,29 @@
   .detail p { margin: 0 0 6px; font-size: 14.5px; }
   .detail ul { font-size: 14.5px; margin: 0 0 6px; }
   /* Will-return rows (purple) and cislunar-resident rows (amber) */
-  tr:has(td > .badge.b-W) { background: rgba(122, 85, 193, 0.06); }
-  tr:has(td .badge.b-C) { background: rgba(182, 97, 26, 0.06); }
+  tr:has(td > .badge.b-W) { background: var(--row-w); }
+  tr:has(td .badge.b-C) { background: var(--row-c); }
   hr { border: none; border-top: 1px solid var(--rule); margin: 40px 0; }
   .small { font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
+  .theme-toggle { position: fixed; top: 12px; right: 14px; z-index: 10; font-family: var(--sans); font-size: 12.5px; padding: 6px 12px; border-radius: 16px; border: 1px solid var(--rule); background: var(--panel); color: var(--fg); cursor: pointer; box-shadow: var(--shadow); }
+  .theme-toggle:hover { border-color: var(--link); color: var(--link); }
 </style>
+<script>(function(){try{var t=localStorage.getItem("beyondgeo-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme"></button>
+<script>(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle"), mq=window.matchMedia("(prefers-color-scheme: dark)");
+  function current(){return root.getAttribute("data-theme")||(mq.matches?"dark":"light");}
+  function label(){var dark=current()==="dark";btn.textContent=dark?"☀ Light":"☾ Dark";btn.title=dark?"Switch to the light theme":"Switch to the dark theme";}
+  btn.addEventListener("click",function(){var next=current()==="dark"?"light":"dark";root.setAttribute("data-theme",next);try{localStorage.setItem("beyondgeo-theme",next);}catch(e){}label();});
+  if(mq.addEventListener)mq.addEventListener("change",label);
+  label();
+})();</script>
 <div class="wrap">
 
 <h1>Beyond-GEO Missions: Upper-Stage Disposal &amp; Orbit Evolution</h1>
-<p class="lede">Where the upper stages, kick stages and derelict spacecraft of missions launched beyond GEO — lunar, planetary, Sun–Earth Lagrange-point and high-Earth-orbit science — are now, how their orbits evolved, and when they come back. Status as of <b>2026-12-02</b>; every <i>Now</i> line names its source and epoch.</p>
+<p class="lede">Where the upper stages, kick stages and derelict spacecraft of missions launched beyond GEO — lunar, planetary, Sun–Earth Lagrange-point and high-Earth-orbit science — are now, how their orbits evolved, and when they come back. Status as of <b>2026-12-21</b>; every <i>Now</i> line names its source and epoch.</p>
 
 <div class="toc">
   <ol>
@@ -189,7 +232,7 @@
     <tr><td>MAVEN</td><td class="col-id">2013-063</td><td class="col-id col-wrap">—</td><td class="col-id">2013-11-18</td><td class="col-status"><span class="badge b-H">H</span> Centaur heliocentric</td></tr>
     <tr><td class="col-mission"><a href="#m-exomars">ExoMars 2016 (TGO)</a></td><td class="col-id">2016-017</td><td class="col-id col-wrap">41388 / 41389</td><td class="col-id">2016-03-14</td><td class="col-status">TGO at Mars; <span class="badge b-H">H</span> Breeze-M heliocentric</td></tr>
     <tr><td class="col-mission"><a href="#m-insight">InSight</a></td><td class="col-id">2018-042</td><td class="col-id col-wrap">—</td><td class="col-id">2018-05-05</td><td class="col-status">Lander on Mars (ended 2022); <span class="badge b-H">H</span> Centaur heliocentric</td></tr>
-    <tr><td class="col-mission"><a href="#m-bepi">BepiColombo</a></td><td class="col-id">2018-080</td><td class="col-id col-wrap">43653 / 43654</td><td class="col-id">2018-10-20</td><td class="col-status">In Mercury orbit since 2026-11-21; <span class="badge b-H">H</span> Ariane 5 stage heliocentric</td></tr>
+    <tr><td class="col-mission"><a href="#m-bepi">BepiColombo</a></td><td class="col-id">2018-080</td><td class="col-id col-wrap">43653 / 43654</td><td class="col-id">2018-10-20</td><td class="col-status">In Mercury orbit since 2026-11-21, MPO and Mio separated 2026-12-09; <span class="badge b-H">H</span> Ariane 5 stage heliocentric</td></tr>
     <tr><td class="col-mission"><a href="#m-hope">Hope (EMM)</a></td><td class="col-id">2020-047</td><td class="col-id col-wrap">45918 / 45919</td><td class="col-id">2020-07-19</td><td class="col-status">At Mars; <span class="badge b-W">W</span> H-IIA stage 2 returns Jul 2049</td></tr>
     <tr><td class="col-mission"><a href="#m-tianwen1">Tianwen-1</a></td><td class="col-id">2020-049</td><td class="col-id col-wrap">45935 / 45936</td><td class="col-id">2020-07-23</td><td class="col-status">At Mars; <span class="badge b-W">W</span> CZ-5 stage 2 returns Aug 2046</td></tr>
     <tr><td class="col-mission"><a href="#m-mars2020">Mars 2020 Perseverance</a></td><td class="col-id">2020-052</td><td class="col-id col-wrap">45983 / 45984</td><td class="col-id">2020-07-30</td><td class="col-status">On Mars; <span class="badge b-H">H</span> Centaur heliocentric</td></tr>
@@ -247,7 +290,7 @@
     <tr><td class="col-mission"><a href="#m-aditya">Aditya-L1</a></td><td class="col-id">2023-132</td><td class="col-id col-wrap">57754 / 57755</td><td class="col-id">2023-09-02</td><td class="col-status">SE-L1 (operating); PS4 stage decaying, apogee now below GEO</td></tr>
     <tr><td class="col-mission"><a href="#m-cert2">Cert-2 Vulcan Centaur</a></td><td class="col-id">2024-179</td><td class="col-id col-wrap">61448</td><td class="col-id">2024-10-04</td><td class="col-status"><span class="badge b-W">W</span> heliocentric; Earth perigee 2029-02-27 (q 8 900 ± 4 600 km, atmospheric entry possible)</td></tr>
     <tr><td class="col-mission"><a href="#m-imap">IMAP + SWFO-L1 + Carruthers</a></td><td class="col-id">2025-215</td><td class="col-id col-wrap">65725 / 65726 / 65727 / 65728</td><td class="col-id">2025-09-24</td><td class="col-status">Three spacecraft at SE-L1 (operating); <span class="badge b-H">H</span> F9 stage 2 heliocentric</td></tr>
-    <tr><td class="col-mission"><a href="#m-roman">Roman Space Telescope</a></td><td class="col-id">2026-199</td><td class="col-id col-wrap">100532 / 100533</td><td class="col-id">2026-08-30</td><td class="col-status">Transfer to SE-L2 (arrival ~Dec 2026); <span class="badge b-W">W</span> Falcon Heavy stage 2 heliocentric since late Sep 2026 (amateur-tracked), returns Jan 2049 at 3.8 million km</td></tr>
+    <tr><td class="col-mission"><a href="#m-roman">Roman Space Telescope</a></td><td class="col-id">2026-199</td><td class="col-id col-wrap">100532 / 100533</td><td class="col-id">2026-08-30</td><td class="col-status">At SE-L2 since 2026-12-08; <span class="badge b-W">W</span> Falcon Heavy stage 2 heliocentric since late Sep 2026 (amateur-tracked), returns 2049-01-20 at 3.25 million km</td></tr>
   </tbody>
 </table>
 
@@ -496,7 +539,7 @@
 
 <div class="detail" id="m-bepi"><h3>BepiColombo (2018-080)</h3>
 <p><span class="label">Before</span>Ariane 5 from Kourou 2018-10-20; the Ariane 5 stage (43654) is heliocentric (SATCAT).</p>
-<p><span class="label">Now (ESA; JPL −121, data fit to 2026-11-17)</span>after a weak-stability approach (178 000 km from Mercury on 2026-11-01), the Mercury orbit insertion burn began <b>2026-11-21 18:24 UTC</b>. A software fault cut it short, leaving a 75-h orbit instead of the planned 58-h one; ESA says the science orbits are unaffected. The MPO and Mio orbiters separate on 2026-12-09/10.</p></div>
+<p><span class="label">Now (ESA; JPL −121, data fit to 2026-11-17)</span>after a weak-stability approach (178 000 km from Mercury on 2026-11-01), the Mercury orbit insertion burn began <b>2026-11-21 18:24 UTC</b>. A software fault cut it short, leaving a 75-h orbit instead of the planned 58-h one; ESA says the science orbits are unaffected. The MPO and Mio orbiters <b>separated on 2026-12-09 at 22:47 UTC</b>, 8 847 km above Mercury; MPO now steers into its own science orbit over about three months, with science from spring 2027.</p></div>
 
 <div class="detail" id="m-hope"><h3>Hope (EMM, 2020-047)</h3>
 <p>H-IIA from Tanegashima 2020-07-19. The spacecraft is at Mars; the H-IIA second stage (45919) is heliocentric (BG).</p>
@@ -585,7 +628,8 @@
 <div class="detail" id="m-clipper"><h3>Europa Clipper + Falcon Heavy stage 2 (2024-182)</h3>
 <p><span class="label">Before</span>Falcon Heavy from KSC 2024-10-14, all three cores expended. The second stage (61508) went to Earth escape with the spacecraft, leaving 2.0 m/s slower. Its only orbit is Bill Gray's fit to 59 positions in the 15.4 h after launch (G96, V06, 718; NEOCP CC2GM92): perigee 6 573.6 km, geocentric e = 1.670, i = 33.0°, H = 25.7, 0.41″ (<code>24182b.tle</code>, daily states to 2024-11-24). Space-Track has only the parking-orbit elements, GCAT's heliocentric row copies the spacecraft's, and JPL has no entry.</p>
 <p><span class="label">Flybys (JPL −159; fit)</span>Clipper's Mars gravity assist <b>2025-03-01 17:57 UTC at 4 275 km</b> from Mars's centre (884 km altitude). The stage passed Mars ~17:40 UTC at ~39 800 km (90 % range 32 000–75 000 km), the planetary-protection bias (B ≥ 39 000 km) planned for it; the pass changed its speed by ~0.2 km/s.</p>
-<p><span class="label">Future (JPL −159, trajectory OD095 tracked to 2026-11-18; BG Warn 2026-Dec-01)</span>Earth gravity assist 2026-12-03 20:14:11 UTC at 9 605 km from Earth's centre (3 227 km above the Gulf of Guinea), 14.72 km/s, raising the aphelion from 2.36 to 5.53 AU; Jupiter arrival 2030-04-11.</p>
+<p><span class="label">Earth flyby (JPL −159, trajectory OD095; NASA)</span>the last gravity assist, <b>2026-12-03 20:14 UTC at 9 605 km</b> from Earth's centre (3 228 km above the Gulf of Guinea), 14.72 km/s, as predicted; it raised the aphelion from 2.36 to 5.53 AU. All nine instruments were calibrated during the pass.</p>
+<p><span class="label">Future</span>Jupiter arrival 2030-04-11.</p>
 <p><span class="label">Stage future (fit, 2026-12-01)</span>Gray's orbit propagated with DE440 and 1 024 clones to 2124. The stage is in a ~0.99 × 2.70 AU orbit with P ≈ 2.5 yr, so two of its orbits (about five years) bring it back near Earth in <b>autumn 2029</b>: best fit <b>2029-11-04 at 1.15 million km</b> (0.0077 AU, 3 LD). The 15-hour arc and the Mars pass spread the date over <b>2029-08-30 to 12-04</b> (90 %) and the distance from under a lunar distance to beyond 0.25 AU: 25 % of clones come within 0.1 AU, 6 % within 0.01 AU, the closest 95 500 km from Earth's centre. None hits Earth or Mars in 100 years. At H ≈ 25.7 it would be mag 16–17 at the best-fit distance, so it may turn up on the NEOCP as an unknown NEO. Returns continue about every five years.</p></div>
 
 <div class="detail" id="m-tianwen2"><h3>Tianwen-2 (2025-114)</h3>
@@ -648,9 +692,9 @@
 
 <div class="detail" id="m-roman"><h3>Nancy Grace Roman Space Telescope (2026-199)</h3>
 <p><span class="label">Before</span>Falcon Heavy from KSC LC-39A 2026-08-30 11:26:04 UTC; perigee 6 578 km on a C3 = −0.66 km²/s² transfer (BG <code>26199a.tle</code>, built from Horizons). No lunar flyby: closest lunar distance 321 500 km on 2026-08-31 (JPL).</p>
-<p><span class="label">Now (JPL −211, GSFC post-launch trajectory, tracking to 2026-11-15)</span>completing its transfer; 1.49 million km from Earth on 2026-10-25 and 1.21 million km on 2026-11-29. SE-L2 orbit insertion is planned ~2026-12-08, about 100 days after launch. SATCAT: 100532 "L2 LAGRANGIAN ORBIT".</p>
-<p><span class="label">Stage (fit to 313 amateur observations 2026-08-30 to 10-17, 16 linked NEOCP designations, 0.76″)</span>the Falcon Heavy second stage (100533) — SATCAT also labels it "L2" — left Earth's Hill sphere in late Sep 2026 and was 2.5 million km away on 2026-10-17. Osculating heliocentric elements on 2026-10-17, while Earth was still perturbing it: a = 1.0205 AU, e = 0.0137, i = 0.11°, q = 1.0065 AU, Q = 1.0344 AU, P = 376.5 d, AMR 0.0128 m²/kg, Earth MOID 0.0101 AU.</p>
-<p><span class="label">Stage future (fit, 2026-11-10)</span>A find_orb refit (258 of the 313 observations, 0.51″, AMR 0.011 m²/kg) propagated with DE440 N-body gravity and radiation pressure, with 128 covariance clones: Earth keeps pulling on the stage until about Mar 2027, after which the period settles at 382.3 d (a = 1.031 AU, e = 0.023) — a 22.4-yr synodic period. The stage returns <b>2049-01-29 at 3.80 million km</b> (clones 3.79–3.81 million km within ±1 day; AMR from 0 to 0.022 m²/kg moves it to 2049-01-27…30 and 3.70–3.90 million km), and again on 2073-12-28 at 3.65 million km.</p></div>
+<p><span class="label">Now (JPL −211, tracking to 2026-12-13; NASA)</span>arrived in its SE-L2 quasi-halo orbit on <b>2026-12-08</b> (~14:00 UTC) with a 6-second insertion burn of 13 cm/s that used about 1 kg of propellant, leaving fuel for two decades. Commissioning continues; science from early 2027. SATCAT: 100532 "L2 LAGRANGIAN ORBIT".</p>
+<p><span class="label">Stage (fit to 336 amateur observations 2026-08-30 to 12-17, 17 linked NEOCP designations, 0.48″)</span>the Falcon Heavy second stage (100533) — SATCAT also labels it "L2" — left Earth's Hill sphere in late Sep 2026 and was 2.5 million km away on 2026-10-17. Osculating heliocentric elements on 2026-12-17, 6.1 million km from Earth and still perturbed by it: a = 1.0284 AU, e = 0.0220, i = 0.12°, q = 1.0058 AU, Q = 1.0511 AU, P = 380.9 d, AMR 0.0083 m²/kg, Earth MOID 0.0153 AU.</p>
+<p><span class="label">Stage future (fit, 2026-12-21)</span>A find_orb refit of the arc to 2026-12-17 (315 of the 336 observations, 0.39″, AMR 0.0081 m²/kg) propagated with DE440 N-body gravity and radiation pressure, with 128 covariance clones: Earth keeps pulling on the stage until about Mar 2027, after which the period settles at 382.3 d (a = 1.031 AU, e = 0.023) — a 22.4-yr synodic period. The stage returns <b>2049-01-20 at 3.25 million km</b> (clones 3.24–3.25 million km, same day; AMR from 0 to 0.016 m²/kg moves it to 2049-01-19…21 and 3.14–3.35 million km). The November fit to the seven-week arc had given 2049-01-29 at 3.80 million km, outside its own clone spread, so the formal spread understates the real uncertainty. The next pass, in 2073 (nominal 2073-08-31 at 3.5 million km), depends strongly on radiation pressure.</p></div>
 
 <h4>3.5 High-Earth-orbit science</h4>
 
@@ -733,7 +777,6 @@
     <tr><td class="col-id">2025-08-31</td><td><a href="#m-juice">JUICE</a></td><td>Venus gravity assist</td><td>11 140 km from Venus's centre (JPL)</td></tr>
     <tr><td class="col-id">2025-09-23</td><td><a href="#m-osirisrex">OSIRIS-APEX</a></td><td>First Earth gravity assist</td><td>9 814 km from centre (JPL); Warn line retired</td></tr>
     <tr><td class="col-id">2025-12-12</td><td><a href="#m-change6">Chang'e-6 orbiter</a></td><td>Ballistic lunar flyby into its Earth–Moon L2 orbit</td><td>3 178 km from the Moon's centre at 19:27 UTC (amateur reconstruction)</td></tr>
-    <tr><td class="col-id">2026-01-08 to 11-26</td><td><a href="#m-change6">Chang'e-6 orbiter</a></td><td>25 passes behind the Moon, 12.3–14.3 d apart</td><td>33 100–37 300 km; held by 20 burns of 0.10–0.58 m/s, 4.65 m/s in all (amateur reconstruction)</td></tr>
     <tr><td class="col-id">2026-03-29</td><td><a href="#m-change3">Chang'e 3 booster</a></td><td>Lowest perigee since launch</td><td>22 728 km from centre (reconstruction)</td></tr>
     <tr><td class="col-id">2026-04-06</td><td><a href="#m-artemis2">Artemis II</a></td><td>Crewed lunar flyby</td><td>8 282 km from the Moon's centre, 6 545 km altitude (JPL)</td></tr>
     <tr><td class="col-id">2026-05-11</td><td><a href="#m-dart">DART F9 stage 2</a></td><td>Forecast Earth return</td><td>2.72 million km, 2.8 km/s (JPL); recovered by Bill Gray, Warn line retired</td></tr>
@@ -749,6 +792,9 @@
     <tr><td class="col-id">2026-11-10</td><td><a href="#m-cert2">Cert-2 Centaur</a></td><td>First recovery window</td><td>No recovery reported by 2026-12-02; BG Warn 2026-Nov-10</td></tr>
     <tr><td class="col-id">2026-11-10</td><td><a href="#m-change3">Chang'e 3 booster</a></td><td>Recovered on the NEOCP (6L91321)</td><td>110″ (6.5 min) from the October prediction; 87 positions to Nov 29</td></tr>
     <tr><td class="col-id">2026-11-21</td><td><a href="#m-bepi">BepiColombo</a></td><td>Mercury orbit insertion, 18:24 UTC</td><td>A software fault cut the burn short: 75-h orbit instead of 58-h (ESA)</td></tr>
+    <tr><td class="col-id">2026-12-03</td><td><a href="#m-clipper">Europa Clipper</a></td><td>Earth gravity assist, the last before Jupiter</td><td>3 228 km altitude at 20:14 UTC, as predicted (9 605 km from centre, JPL −159); all nine instruments calibrated (NASA)</td></tr>
+    <tr><td class="col-id">2026-12-08</td><td><a href="#m-roman">Roman</a></td><td>SE-L2 orbit insertion, ~14:00 UTC</td><td>6-second burn, 13 cm/s, ~1 kg of propellant; quasi-halo orbit (NASA)</td></tr>
+    <tr><td class="col-id">2026-12-09</td><td><a href="#m-bepi">BepiColombo</a></td><td>MPO and Mio separate, 22:47 UTC</td><td>8 847 km above Mercury; Mio's first signal 23:37 UTC (ESA, JAXA, JPL −121)</td></tr>
   </tbody>
 </table>
 
@@ -757,10 +803,7 @@
 <table>
   <thead><tr><th>Date</th><th>Object</th><th>Event</th><th>Source</th></tr></thead>
   <tbody>
-    <tr><td class="col-id">2026-12-03</td><td><a href="#m-clipper">Europa Clipper</a></td><td>Earth gravity assist, 9 605 km (3 227 km alt) at 20:14 UTC</td><td>JPL −159; Warn 2026-Dec-01</td></tr>
-    <tr><td class="col-id">~2026-12-08</td><td><a href="#m-roman">Roman</a></td><td>SE-L2 orbit insertion, ~100 days after launch</td><td>NASA; JPL −211</td></tr>
-    <tr><td class="col-id">2026-12-09 / 12-23</td><td><a href="#m-change6">Chang'e-6 orbiter</a></td><td>Lunar passes, 37 800 km (16:28 UTC) and ~31 000 km, if no burn</td><td>amateur fit</td></tr>
-    <tr><td class="col-id">2026-12-09/10</td><td><a href="#m-bepi">BepiColombo</a></td><td>MPO and Mio separate</td><td>ESA</td></tr>
+    <tr><td class="col-id">2027-03 to 04</td><td><a href="#m-bepi">BepiColombo MPO</a></td><td>In its own science orbit; science begins</td><td>ESA</td></tr>
     <tr><td class="col-id">2027-03-16</td><td><a href="#m-osirisrex">OSIRIS-APEX</a></td><td>Earth gravity assist, 10 561 km</td><td>JPL −64; Warn 2027-Feb-01</td></tr>
     <tr><td class="col-id">2027-06-08</td><td><a href="#m-herschelplanck">Planck</a></td><td>Distant return, 12.8 million km</td><td>JPL −489; Warn 2027-Mar-01</td></tr>
     <tr><td class="col-id">2027-08</td><td><a href="#m-mmx">MMX</a></td><td>Mars arrival</td><td>JAXA</td></tr>
@@ -797,7 +840,7 @@
     <tr><td class="col-id">2047-01</td><td><a href="#m-tesla">Tesla Roadster + FH stage 2</a></td><td>Return</td><td>BG Warn 2046-Nov-01</td></tr>
     <tr><td class="col-id">2047-06</td><td><a href="#m-jwst">JWST ESC-A</a></td><td>Return</td><td>BG Warn 2047-Jan-01</td></tr>
     <tr><td class="col-id">2047–48</td><td>2024 BY15</td><td>Return ("in coming year?")</td><td>BG Warn 2047-Jul-01</td></tr>
-    <tr><td class="col-id">2049-01-29</td><td><a href="#m-roman">Roman Falcon Heavy stage 2</a></td><td>Distant return, 3.80 million km</td><td>fit</td></tr>
+    <tr><td class="col-id">2049-01-20</td><td><a href="#m-roman">Roman Falcon Heavy stage 2</a></td><td>Distant return, 3.25 million km</td><td>fit (arc to 2026-12-17)</td></tr>
     <tr><td class="col-id">2049-07</td><td><a href="#m-hope">Hope H-IIA stage 2</a></td><td>Return</td><td>BG Warn 2049-Apr-01</td></tr>
     <tr><td class="col-id">2051-10</td><td><a href="#m-lucy">Lucy Centaur</a></td><td>Return</td><td>BG Warn 2051-Aug-01</td></tr>
     <tr><td class="col-id">2051-11</td><td><a href="#m-hera">Hera F9 stage 2</a></td><td>Return</td><td>BG Warn 2051-Jul-01</td></tr>

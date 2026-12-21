@@ -6,7 +6,10 @@ Lagrange-point and high-Earth-orbit science — how their orbits evolved, and
 when they come back.
 
 The page is `index.html`; open it directly or visit
-`https://exoplanet5.github.io/beyondgeo/`. Status as of 2026-12-02.
+`https://exoplanet5.github.io/beyondgeo/`. Status as of 2026-12-21.
+
+The page follows the system light or dark setting; the button at the upper right
+switches theme and the browser remembers the choice.
 
 ## What's on the page
 
