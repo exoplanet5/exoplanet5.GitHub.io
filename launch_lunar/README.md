@@ -5,6 +5,6 @@
 This project has moved to its dedicated repository:
 
 - **Source:** https://github.com/exoplanet5/lunarlaunchwindow
-- **Live page:** https://zhuoxiaowang-lunar-launch-window.static.hf.space
+- **Live page:** https://exoplanet5.github.io/lunarlaunchwindow/
 
 The `index.html` here redirects to the dedicated repository.
