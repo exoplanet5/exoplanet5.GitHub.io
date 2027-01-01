@@ -1,20 +1,16 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN">
 <HTML>
 <HEAD>
-   <TITLE> Pseudo-MPEC for SO000CR </TITLE>
+   <TITLE> Combined orbit for SO000CR: SO000CR = SE000C5 = SE000C6 = ZTF10Gh = ZTF10HK </TITLE>
    <META http-equiv=Content-Type content="text/html; charset=utf-8">
-   <style type="text/css">
-   .neocp {color:black; background-color:black; text-decoration:blink;}
-   .whtext {color:white;}
-   </style>
 </HEAD>
 <BODY>
 
-<P><b>  "Pseudo-MPEC" for SO000CR </b></p>
+<P><b>  Combined orbit for SO000CR = SE000C5 = SE000C6 = ZTF10Gh = ZTF10HK </b></p>
 
-<p><i> Created 2026 Nov  7  5:58:03 UT using <a href="https://www.projectpluto.com/find_orb.htm">Find_Orb</a></i></p>
-<p><i> <a href="https://www.projectpluto.com/mpec_xpl.htm"> Click here for an
-   explanation of pseudo-MPECs </a> </i> </p>
+<p><i> Created 2027 Jan 01 03:15:36 UT. find_orb cannot fit these nights together, so the orbit, residuals and ephemeris here come
+from the catalog's own fit, in which the push of sunlight may be tilted and may change, and which includes sunlight reflected by the Earth (<a href="#drift">how, and how far to trust it</a>). The layout follows
+Project Pluto's <a href="https://www.projectpluto.com/mpec_xpl.htm">pseudo-MPECs</a>. </i></p>
 
 <ul>
 <li> <a href="#ast"> Astrometry </a> </li>
@@ -22,16 +18,10 @@
 <li> <a href="#elements"> Orbital elements </a> </li>
 <li> <a href="#residuals"> Residuals in arcseconds </a> </li>
 <li> <a href="#eph"> Ephemeris </a> </li>
-
-<li> <a href="https://cgi.minorplanetcenter.net/cgi-bin/showobsorbs.cgi?Obj=SO000CR&amp;obs=y"> Astrometry (from NEOCP,  if available) </a> </li>
-<li> <a href="https://cneos.jpl.nasa.gov/scout/#/object/SO000CR"> 'Scout' (JPL) information </a> </li>
-<li> <a href="https://neofixer.arizona.edu/site/500/SO000CR"> NEOfixer information </a> </li>
+<li> <a href="#drift"> The sunlight push </a> </li>
 </ul>
-<p>
-<input type = "button" value = "Orbit Simulator View" onclick = "window.open('http://orbitsimulator.com/gravitySimulatorCloud/yr/gsim2023.html?sv,1,SO000CR,2461300.50,149557404618.984924,-16292332124.838646,7849187.097312,1466.998748,30180.835277,475.126502,0,0,00FF00,90,65,,16000,0,12,1,0,31.179957,0.150000')">
-</p>
 <pre> <a name="ast"></a>
-<a href="https://www.projectpluto.com/mpec_xpl.htm#astrometry"> <b>Astrometry:</b> </a>
+<b>Astrometry:</b>
 <a name="o001"></a><a href="#r001">     SO000CR</a>*0B2026 09 15.70652201 21 32.081+14 16 16.50   ~9FI5 16.16VVNEOCP<a href="#stn_E54">E54</a>
 <a name="o002"></a><a href="#r002">     SO000CR</a> 0B2026 09 15.70783101 21 43.541+14 21 08.14   ~9FI5 15.95VVNEOCP<a href="#stn_E54">E54</a>
 <a name="o003"></a><a href="#r003">     SO000CR</a> 0B2026 09 15.70919201 21 55.522+14 26 10.79   ~9FI5 16.4 VVNEOCP<a href="#stn_E54">E54</a>
@@ -53,116 +43,139 @@
 <a name="o019"></a><a href="#r019">     SE000C6</a> 0B2026 09 17.04565502 16 21.410+18 59 54.71         16.07VV     <a href="#stn_R43">R43</a>
 <a name="o020"></a><a href="#r020">     SE000C6</a> 0B2026 09 17.04696402 16 40.656+19 05 45.67         16.09VV     <a href="#stn_R43">R43</a>
 <a name="o021"></a><a href="#r021">     SE000C6</a> 0B2026 09 17.04832502 17 00.739+19 11 51.72         16.12VV     <a href="#stn_R43">R43</a>
-<a name="o022"></a><a href="#r022">     ZTF10Gh</a> 0C2026 10 08.34770302 18 00.080+22 20 51.41        !15.79iU     <a href="#stn_I41">I41</a>
-<a name="o023"></a><a href="#r023">     ZTF10Gh</a> 0C2026 10 08.34805002 18 03.323+22 22 04.27        !15.79iU     <a href="#stn_I41">I41</a>
-<a name="o024"></a><a href="#r024">     ZTF10Gh</a> 0C2026 10 08.35253402 18 46.086+22 38 00.81        !15.90iU     <a href="#stn_I41">I41</a>
-<a name="o025"></a><a href="#r025">     ZTF10Gh</a> 0C2026 10 08.35288102 18 49.375+22 39 14.25        !15.90iU     <a href="#stn_I41">I41</a>
-<a name="o026"></a><a href="#r026">     ZTF10Gh</a> 0C2026 10 08.35853702 19 43.892+22 59 23.13        !16.01RU     <a href="#stn_I41">I41</a>
-<a name="o027"></a><a href="#r027">     ZTF10Gh</a> 0C2026 10 08.35888502 19 47.150+23 00 35.81        !16.01RU     <a href="#stn_I41">I41</a>
-<a name="o028"></a><a href="#r028">     ZTF10Gh</a> 0C2026 10 08.36608902 20 57.682+23 26 16.42        !15.96RU     <a href="#stn_I41">I41</a>
-<a name="o029"></a><a href="#r029">     ZTF10Gh</a> 0C2026 10 08.36643602 21 01.066+23 27 30.12        !15.96RU     <a href="#stn_I41">I41</a>
-<a name="o030"></a><a href="#r030">     ZTF10HK</a>*0C2026 11 03.42328603 23 45.935+36 44 00.40        !15.78RUNEOCP<a href="#stn_I41">I41</a>
-<a name="o031"></a><a href="#r031">     ZTF10HK</a> 0C2026 11 03.42363403 23 51.686+36 44 58.72        !15.78RUNEOCP<a href="#stn_I41">I41</a>
-<a name="o032"></a><a href="#r032">     ZTF10HK</a> 0C2026 11 03.42375603 23 53.754+36 45 20.05        !15.74RUNEOCP<a href="#stn_I41">I41</a>
-<a name="o033"></a><a href="#r033">     ZTF10HK</a> 0C2026 11 03.42410403 23 59.556+36 46 19.10        !15.74RUNEOCP<a href="#stn_I41">I41</a>
+<a name="o022"></a><a href="#r022">     ZTF10Gh</a> 0C2026 10 08.34770302 18 00.080+22 20 51.41         15.79iU     <a href="#stn_I41">I41</a>
+<a name="o023"></a><a href="#r023">     ZTF10Gh</a> 0C2026 10 08.34805002 18 03.323+22 22 04.27         15.79iU     <a href="#stn_I41">I41</a>
+<a name="o024"></a><a href="#r024">     ZTF10Gh</a> 0C2026 10 08.35253402 18 46.086+22 38 00.81         15.90iU     <a href="#stn_I41">I41</a>
+<a name="o025"></a><a href="#r025">     ZTF10Gh</a> 0C2026 10 08.35288102 18 49.375+22 39 14.25         15.90iU     <a href="#stn_I41">I41</a>
+<a name="o026"></a><a href="#r026">     ZTF10Gh</a> 0C2026 10 08.35853702 19 43.892+22 59 23.13         16.01RU     <a href="#stn_I41">I41</a>
+<a name="o027"></a><a href="#r027">     ZTF10Gh</a> 0C2026 10 08.35888502 19 47.150+23 00 35.81         16.01RU     <a href="#stn_I41">I41</a>
+<a name="o028"></a><a href="#r028">     ZTF10Gh</a> 0C2026 10 08.36608902 20 57.682+23 26 16.42         15.96RU     <a href="#stn_I41">I41</a>
+<a name="o029"></a><a href="#r029">     ZTF10Gh</a> 0C2026 10 08.36643602 21 01.066+23 27 30.12         15.96RU     <a href="#stn_I41">I41</a>
+<a name="o030"></a><a href="#r030">     ZTF10HK</a>*0C2026 11 03.42328603 23 45.935+36 44 00.40         15.78RUNEOCP<a href="#stn_I41">I41</a>
+<a name="o031"></a><a href="#r031">     ZTF10HK</a> 0C2026 11 03.42363403 23 51.686+36 44 58.72         15.78RUNEOCP<a href="#stn_I41">I41</a>
+<a name="o032"></a><a href="#r032">     ZTF10HK</a> 0C2026 11 03.42375603 23 53.754+36 45 20.05         15.74RUNEOCP<a href="#stn_I41">I41</a>
+<a name="o033"></a><a href="#r033">     ZTF10HK</a> 0C2026 11 03.42410403 23 59.556+36 46 19.10         15.74RUNEOCP<a href="#stn_I41">I41</a>
 <a name="stations"></a>
-<a href="https://www.projectpluto.com/mpec_xpl.htm#stns"><b>Station data:
-</b></a><a name="stn_E54"></a>(E54) TransAstra at Springbrook  (<a title="Click for map" href="http://maps.google.com/maps?q=-31.28174,+149.08147">S31.281736 E149.081470</a>)  Australia/NSW.
+<b>Station data:</b>
+<a name="stn_E54"></a>(E54) TransAstra at Springbrook  (<a title="Click for map" href="http://maps.google.com/maps?q=-31.28174,+149.08147">S31.281736 E149.081470</a>)  Australia/NSW.
 <a name="stn_I41"></a>(I41) <a href="http://ptf.caltech.edu">Palomar Mountain--ZTF</a>  (<a title="Click for map" href="http://maps.google.com/maps?q=33.35734,+-116.85978">N33.357336 W116.859780</a>)  US/California.
    Observers B. T. <a href="https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=42177&amp;view=OPD">Bolin</a>, Z. T. F. Collaboration. Measurers B. T. Bolin,
    Z.-Y. Lin, F. J. <a href="https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=438973&amp;view=OPD">Masci</a>. 1.2-m f/2.4 Schmidt.
 <a name="stn_R43"></a>(R43) TransAstra TKO at e-EYE  (<a title="Click for map" href="http://maps.google.com/maps?q=38.21529,+-6.62719">N38.215291 W6.627190</a>)  Spain.
 <a name="elements"></a>
-<a href="https://www.projectpluto.com/mpec_xpl.htm#elems"><b>Orbital elements:  SO000CR</b></a>
-   Perigee 2026 Sep 17.42081 +/- 0.000393 TT = 10:05:57 (JD 2461300.92081)
-Epoch 2026 Sep 17.0 TT; AMR 43.899 +/- 3.07 m^2/kg               Find_Orb
-M 232.17360266 +/- 0.13             (J2000 equator)
-n 303.76349526 +/- 0.0435           Peri.  190.35467 +/- 0.022
-a 47305.6613 +/- 4.52               Node    11.03305 +/- 0.0017
-e   0.6709102 +/- 0.000456          Incl.   46.69693 +/- 0.0021
-P1706.559m/1.185d          H 31.18  G  0.15   U 10.6
-q 15567.8097 +/- 20.1    Q 79043.5129 +/- 29.1
-21 of 33 observations 2026 Sept. 15-17 (32.2 hr); mean residual 0".16
-# 1 00000U          26260.00000000  .00000000  00000-0  00000-0 0    09
-# 2 00000 046.7003 011.4053 6695631 190.2593 232.3373 00.84032982    00
-# State vector (heliocentric equatorial J2000):
-#   +0.999729500956  -0.099941560874  -0.043272782009 AU
-#   +0.847262673104 +15.883376317502  +7.185375112149 mAU/day
-# State vector relative to central body:
-#    0.000414947078   0.000226395850   0.000151520222 AU
-#   -0.736715693686   0.247821871439   0.407691872793 mAU/day
-# Elements written:  7 Nov 2026  5:58:03 (JD 2461351.748656)
-# Full range of obs: 2026 Sept. 15-Nov. 3 (33 observations)
-# Find_Orb ver: 2026 Mar 01
-# Perturbers: 00000408 (Sun/Earth/Moon);  JPL DE-440
-# Barbee-style encounter velocity: -2.9076 km/s
-# Diameter 2.4 meters (assuming 10% albedo)
-# Score: 0.096819
-#  $Name=SO000CR  $Ty=2026  $Tm=11  $Td=16.539560  $MA=303.93563
-#  $ecc=0.0694761  $Eqnx=2000.
-#  $a=1.0424077  $Peri=63.17824  $Node=353.59315  $Incl=0.90265
-#  $EpJD=2461300.500  $q=0.969985  $T=2461361.039560  $H=31.2
-# Sigmas avail: 1
-</pre> <!-- 1 00000U          26260.00000000  .00000000  00000-0  00000-0 0    09 -->
-<!-- 2 00000 046.7003 011.4053 6695631 190.2593 232.3373 00.84032982    00 -->
-<!-- State vector (heliocentric equatorial J2000): -->
-<!--   +0.999729500956  -0.099941560874  -0.043272782009 AU -->
-<!--   +0.847262673104 +15.883376317502  +7.185375112149 mAU/day -->
-<!-- State vector relative to central body: -->
-<!--    0.000414947078   0.000226395850   0.000151520222 AU -->
-<!--   -0.736715693686   0.247821871439   0.407691872793 mAU/day -->
-<!-- Elements written:  7 Nov 2026  5:58:03 (JD 2461351.748656) -->
-<!-- Full range of obs: 2026 Sept. 15-Nov. 3 (33 observations) -->
-<!-- Find_Orb ver: 2026 Mar 01 -->
-<!-- Perturbers: 00000408 (Sun/Earth/Moon);  JPL DE-440 -->
-<!-- Barbee-style encounter velocity: -2.9076 km/s -->
-<!-- Diameter 2.4 meters (assuming 10% albedo) -->
-<!-- Score: 0.096819 -->
-<!--  $Name=SO000CR  $Ty=2026  $Tm=11  $Td=16.539560  $MA=303.93563 -->
-<!--  $ecc=0.0694761  $Eqnx=2000. -->
-<!--  $a=1.0424077  $Peri=63.17824  $Node=353.59315  $Incl=0.90265 -->
-<!--  $EpJD=2461300.500  $q=0.969985  $T=2461361.039560  $H=31.2 -->
-<!-- Sigmas avail: 1 -->
-<pre><b><a name="residuals"></a><a href="https://www.projectpluto.com/mpec_xpl.htm#resids">Residuals in arcseconds:</a> </b>
-<a name="r001"></a><a href="#o001">260915</a> <a href="#stn_E54">E54</a>  .04-  .22-    <a name="r012"></a><a href="#o012">260917</a> <a href="#stn_R43">R43</a>  .42+  .18+    <a name="r023"></a><a href="#o023">261008</a> <a href="#stn_I41">I41</a>( 474+  476+)   
-<a name="r002"></a><a href="#o002">260915</a> <a href="#stn_E54">E54</a>  .11-  .17+    <a name="r013"></a><a href="#o013">260917</a> <a href="#stn_R43">R43</a>  .09+  .02+    <a name="r024"></a><a href="#o024">261008</a> <a href="#stn_I41">I41</a>( 473+  475+)   
-<a name="r003"></a><a href="#o003">260915</a> <a href="#stn_E54">E54</a>  .30+  .06+    <a name="r014"></a><a href="#o014">260917</a> <a href="#stn_R43">R43</a>  .22-  .04+    <a name="r025"></a><a href="#o025">261008</a> <a href="#stn_I41">I41</a>( 473+  474+)   
-<a name="r004"></a><a href="#o004">260915</a> <a href="#stn_E54">E54</a>  .09-  .06+    <a name="r015"></a><a href="#o015">260917</a> <a href="#stn_R43">R43</a>  .18-  .06+    <a name="r026"></a><a href="#o026">261008</a> <a href="#stn_I41">I41</a>( 472+  474+)   
-<a name="r005"></a><a href="#o005">260915</a> <a href="#stn_E54">E54</a>  .05-  .03-    <a name="r016"></a><a href="#o016">260917</a> <a href="#stn_R43">R43</a>  .21-  .16-    <a name="r027"></a><a href="#o027">261008</a> <a href="#stn_I41">I41</a>( 470+  472+)   
-<a name="r006"></a><a href="#o006">260915</a> <a href="#stn_E54">E54</a>  .00   .24-    <a name="r017"></a><a href="#o017">260917</a> <a href="#stn_R43">R43</a>  .20-  .02+    <a name="r028"></a><a href="#o028">261008</a> <a href="#stn_I41">I41</a>( 470+  471+)   
-<a name="r007"></a><a href="#o007">260915</a> <a href="#stn_E54">E54</a>  .20+  .25+    <a name="r018"></a><a href="#o018">260917</a> <a href="#stn_R43">R43</a>  .10-  .08+    <a name="r029"></a><a href="#o029">261008</a> <a href="#stn_I41">I41</a>( 470+  471+)   
-<a name="r008"></a><a href="#o008">260915</a> <a href="#stn_E54">E54</a>  .20-  .01-    <a name="r019"></a><a href="#o019">260917</a> <a href="#stn_R43">R43</a>  .06-  .08-    <a name="r030"></a><a href="#o030">261103</a> <a href="#stn_I41">I41</a>(4510+ 3200+)   
-<a name="r009"></a><a href="#o009">260917</a> <a href="#stn_R43">R43</a>  .12-  .16-    <a name="r020"></a><a href="#o020">260917</a> <a href="#stn_R43">R43</a>  .03+  .21-    <a name="r031"></a><a href="#o031">261103</a> <a href="#stn_I41">I41</a>(4513+ 3199+)   
-<a name="r010"></a><a href="#o010">260917</a> <a href="#stn_R43">R43</a>  .11+  .06+    <a name="r021"></a><a href="#o021">260917</a> <a href="#stn_R43">R43</a>  .22+  .08+    <a name="r032"></a><a href="#o032">261103</a> <a href="#stn_I41">I41</a>(4515+ 3200+)   
-<a name="r011"></a><a href="#o011">260917</a> <a href="#stn_R43">R43</a>  .18+  .03+    <a name="r022"></a><a href="#o022">261008</a> <a href="#stn_I41">I41</a>( 475+  477+)   <a name="r033"></a><a href="#o033">261103</a> <a href="#stn_I41">I41</a>(4518+ 3201+)   
-
-<a name="eph"></a><a href="https://www.projectpluto.com/mpec_xpl.htm#ephems"><b>Ephemerides (geocentric):</b></a>
-Date (UTC) HH:MM   RA             Dec           delta  r     elong  mag  "/min    PA  
----- -----------  ------------   ------------  ------ ------ -----  --- ------- ------
-2026 11 03 10:10  03 27 55.720   +35 55 08.94   70931 0.9925 155.7 15.7  224.62  57.5 
-2026 11 03 10:20  03 30 34.527   +36 15 28.23   70294 0.9925 155.2 15.7  228.69  57.9 
-2026 11 03 10:30  03 33 17.697   +36 35 56.51   69636 0.9925 154.6 15.7  233.02  58.3 
-2026 11 03 10:40  03 36 05.507   +36 56 34.07   68957 0.9925 154.0 15.7  237.61  58.7 
-2026 11 03 10:50  03 38 58.256   +37 17 21.18   68258 0.9925 153.3 15.7  242.49  59.1 
-2026 11 03 11:00  03 41 56.268   +37 38 18.07   67538 0.9925 152.7 15.7  247.67  59.6 
-2026 11 03 11:10  03 44 59.896   +37 59 24.96   66796 0.9925 152.1 15.7  253.19  60.1 
-2026 11 03 11:20  03 48 09.522   +38 20 42.02   66032 0.9925 151.4 15.6  259.07  60.5 
-2026 11 03 11:30  03 51 25.565   +38 42 09.35   65246 0.9924 150.7 15.6  265.33  61.1 
-2026 11 03 11:40  03 54 48.481   +39 03 47.02   64437 0.9924 150.0 15.6  272.02  61.6 
-2026 11 03 11:50  03 58 18.770   +39 25 35.00   63605 0.9924 149.3 15.6  279.17  62.1 
-2026 11 03 12:00  04 01 56.979   +39 47 33.17   62749 0.9924 148.5 15.6  286.82  62.7 
-2026 11 03 12:10  04 05 43.711   +40 09 41.30   61870 0.9924 147.8 15.6  295.03  63.3 
-2026 11 03 12:20  04 09 39.629   +40 31 59.02   60965 0.9924 147.0 15.6  303.83  64.0 
-2026 11 03 12:30  04 13 45.464   +40 54 25.77   60036 0.9924 146.2 15.6  313.30  64.6 
-2026 11 03 12:40  04 18 02.029   +41 17 00.79   59080 0.9924 145.3 15.6  323.50  65.3 
-2026 11 03 12:50  04 22 30.222   +41 39 43.03   58099 0.9924 144.5 15.6  334.52  66.1 
-2026 11 03 13:00  04 27 11.041   +42 02 31.14   57090 0.9924 143.5 15.6  346.43  66.9 
-2026 11 03 13:10  04 32 05.603   +42 25 23.36   56054 0.9923 142.6 15.5  359.35  67.7 
-2026 11 03 13:20  04 37 15.151   +42 48 17.40   54989 0.9923 141.6 15.5  373.40  68.6 
+<b>Orbital elements:  SO000CR = SE000C5 = SE000C6 = ZTF10Gh = ZTF10HK</b>
+   Perigee 2026 Nov 2.56758 +/- 0.00095 TT (JD 2461347.06758)
+Epoch 2026 Nov 3.0 TT = JDT 2461347.5                             hamfit
+M 132.34375 +/- 0.29                (J2000 equator)
+n 306.05063 +/- 0.011               Peri.  214.6436 +/- 0.062
+a 47069.69 +/- 1.1                  Node   9.4339 +/- 0.0041
+e 0.7431081 +/- 0.00044             Incl.  47.0111 +/- 0.0032
+P 1693.837m/1.1763d                 H 28.9  G 0.15  (mean of the single-night fits)
+q 12091.8 +/- 21    Q 82047.6 +/- 20  km
+33 of 33 observations 2026 Sep. 15-Nov. 3; rms residual 0.56&quot; (0.29&quot; across the motion)
+Sunlight push 44.6 m^2/kg, constant on average (section below)
+# State vector relative to the Earth&#x27;s centre (J2000 equator), km and km/s:
+#   +66899.861564 +32866.700110 +23018.392950
+#   -0.065855105 +0.901856787 +0.965994384
 </pre>
+<pre><b><a name="residuals"></a>Residuals in arcseconds (RA*cos(Dec), Dec; observed minus computed):</b>
+<a name="r001"></a><a href="#o001">260915</a> <a href="#stn_E54">E54</a>  .16+  .16+    <a name="r012"></a><a href="#o012">260917</a> <a href="#stn_R43">R43</a>  .48+  .25+    <a name="r023"></a><a href="#o023">261008</a> <a href="#stn_I41">I41</a>  .01-  .57-    
+<a name="r002"></a><a href="#o002">260915</a> <a href="#stn_E54">E54</a>  .09+  .56+    <a name="r013"></a><a href="#o013">260917</a> <a href="#stn_R43">R43</a>  .17+  .10+    <a name="r024"></a><a href="#o024">261008</a> <a href="#stn_I41">I41</a>  .07+  .20-    
+<a name="r003"></a><a href="#o003">260915</a> <a href="#stn_E54">E54</a>  .50+  .45+    <a name="r014"></a><a href="#o014">260917</a> <a href="#stn_R43">R43</a>  .14-  .14+    <a name="r025"></a><a href="#o025">261008</a> <a href="#stn_I41">I41</a>  .40-  .78-    
+<a name="r004"></a><a href="#o004">260915</a> <a href="#stn_E54">E54</a>  .11+  .45+    <a name="r015"></a><a href="#o015">260917</a> <a href="#stn_R43">R43</a>  .09-  .18+    <a name="r026"></a><a href="#o026">261008</a> <a href="#stn_I41">I41</a>  .04+  .85+    
+<a name="r005"></a><a href="#o005">260915</a> <a href="#stn_E54">E54</a>  .15+  .36+    <a name="r016"></a><a href="#o016">260917</a> <a href="#stn_R43">R43</a>  .11-  .03-    <a name="r027"></a><a href="#o027">261008</a> <a href="#stn_I41">I41</a>  1.5-  .78-    
+<a name="r006"></a><a href="#o006">260915</a> <a href="#stn_E54">E54</a>  .20-  .55-    <a name="r017"></a><a href="#o017">260917</a> <a href="#stn_R43">R43</a>  .09-  .17+    <a name="r028"></a><a href="#o028">261008</a> <a href="#stn_I41">I41</a>  .54+  .19+    
+<a name="r007"></a><a href="#o007">260915</a> <a href="#stn_E54">E54</a>  .04-  .13-    <a name="r018"></a><a href="#o018">260917</a> <a href="#stn_R43">R43</a>  .01+  .24+    <a name="r029"></a><a href="#o029">261008</a> <a href="#stn_I41">I41</a>  .07+  .32-    
+<a name="r008"></a><a href="#o008">260915</a> <a href="#stn_E54">E54</a>  .46-  .43-    <a name="r019"></a><a href="#o019">260917</a> <a href="#stn_R43">R43</a>  .07+  .09+    <a name="r030"></a><a href="#o030">261103</a> <a href="#stn_I41">I41</a>  .42-  .66+    
+<a name="r009"></a><a href="#o009">260917</a> <a href="#stn_R43">R43</a>  .08-  .14-    <a name="r020"></a><a href="#o020">260917</a> <a href="#stn_R43">R43</a>  .16+  .02-    <a name="r031"></a><a href="#o031">261103</a> <a href="#stn_I41">I41</a>  .39-  .42-    
+<a name="r010"></a><a href="#o010">260917</a> <a href="#stn_R43">R43</a>  .15+  .09+    <a name="r021"></a><a href="#o021">260917</a> <a href="#stn_R43">R43</a>  .36+  .28+    <a name="r032"></a><a href="#o032">261103</a> <a href="#stn_I41">I41</a>  .21+  .09+    
+<a name="r011"></a><a href="#o011">260917</a> <a href="#stn_R43">R43</a>  .23+  .08+    <a name="r022"></a><a href="#o022">261008</a> <a href="#stn_I41">I41</a>  .71+  .54+    <a name="r033"></a><a href="#o033">261103</a> <a href="#stn_I41">I41</a>  .69+  .24-    
+
+<a name="eph"></a><b>Ephemerides (geocentric):</b>
+Date (UTC) HH:MM   RA             Dec           delta  r     elong  mag  "/min    PA
+---- -----------  ------------   ------------  ------ ------ -----  --- ------- ------
+2026 11 03 10:20  03 36 31.459   +37 01 08.07   69148 0.99249 153.8 13.4  239.76  59.0
+2026 11 03 10:30  03 39 23.062   +37 21 42.88   68453 0.99248 153.2 13.4  244.76  59.4
+2026 11 03 10:40  03 42 19.847   +37 42 27.19   67737 0.99247 152.6 13.4  250.07  59.9
+2026 11 03 10:50  03 45 22.160   +38 03 21.21   67000 0.99247 152.0 13.4  255.72  60.4
+2026 11 03 11:00  03 48 30.377   +38 24 25.10   66241 0.99246 151.3 13.4  261.74  60.9
+2026 11 03 11:10  03 51 44.905   +38 45 38.97   65459 0.99245 150.6 13.4  268.17  61.4
+2026 11 03 11:20  03 55 06.192   +39 07 02.89   64655 0.99244 149.9 13.4  275.03  61.9
+2026 11 03 11:30  03 58 34.726   +39 28 36.83   63827 0.99243 149.2 13.4  282.36  62.5
+2026 11 03 11:40  04 02 11.041   +39 50 20.68   62976 0.99242 148.5 13.3  290.21  63.1
+2026 11 03 11:50  04 05 55.726   +40 12 14.22   62102 0.99241 147.7 13.3  298.63  63.7
+2026 11 03 12:00  04 09 49.427   +40 34 17.09   61202 0.99240 146.9 13.3  307.68  64.4
+2026 11 03 12:10  04 13 52.859   +40 56 28.77   60277 0.99239 146.1 13.3  317.41  65.0
+2026 11 03 12:20  04 18 06.811   +41 18 48.51   59327 0.99238 145.3 13.3  327.89  65.7
+2026 11 03 12:30  04 22 32.159   +41 41 15.33   58351 0.99237 144.4 13.3  339.22  66.5
+2026 11 03 12:40  04 27 09.876   +42 03 47.92   57347 0.99236 143.5 13.3  351.49  67.3
+2026 11 03 12:50  04 32 01.044   +42 26 24.59   56316 0.99235 142.6 13.3  364.79  68.1
+2026 11 03 13:00  04 37 06.875   +42 49 03.17   55257 0.99234 141.6 13.3  379.26  69.0
+2026 11 03 13:10  04 42 28.722   +43 11 40.90   54168 0.99233 140.6 13.2  395.04  70.0
+2026 11 03 13:20  04 48 08.106   +43 34 14.29   53050 0.99231 139.6 13.2  412.30  71.0
+2026 11 03 13:30  04 54 06.737   +43 56 38.91   51901 0.99230 138.5 13.2  431.23  72.0
+</pre>
+<!-- hamfit:SO000CR_2026_09_15 -->
+<hr>
+<a name="drift"></a>
+<h2>One orbit for all four nights: the push of sunlight</h2>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+find_orb fits one constant radiation pressure, straight from the Sun. For SO000CR + SE000C5 + SE000C6 + ZTF10Gh + ZTF10HK that is not enough. In this fit the push may be tilted and may change. It is given
+like find_orb's AMR, in m&sup2;/kg. The Sun line is the straight line from the Sun through the object; it turns by about 1&deg; a day along the ecliptic. Forces: the Earth's
+gravity (8&times;8), Sun, Moon, direct sunlight, sunlight reflected by the Earth (fitted at 1.10 &plusmn; 0.23 of its expected size, which also absorbs other small effects), the Earth's heat, very thin air, and the Earth's shadow with its true outline.
+</p>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+<b>Result:</b> 33 of 33 observations, 0.6&Prime; rms (0.29&Prime; across the direction of motion; along it, a timing error of one second
+counts for 2.9&ndash;3.9&Prime;). The push is 44.6 m&sup2;/kg, straight from the Sun within its error. Its average, 44.58 &plusmn; 0.07, shows no slow change. On top of it the push changes irregularly, by less than 0.1% in size and about 0.07&deg; in direction from one revolution to the next. How exactly it does so these nights do not tell: fast changes and a slow once-per-revolution one fit about equally well. One strictly constant push, in the best direction and with the small forces at their expected sizes, leaves 4&Prime;.
+</p>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+<b>The push, averaged over one revolution</b> (&plusmn;1&sigma;, the irregular changes included). The angles are measured from the Sun line: ahead of it (+) or behind it (&minus;) as it turns along the
+ecliptic, and towards ecliptic north (+) or south (&minus;).
+</p>
+<pre>
+date           size, m&sup2;/kg     ahead/behind, &deg;  north/south, &deg;
+2026 Sep 16   44.58 &plusmn;0.07     +0.15 &plusmn;0.15     +0.11 &plusmn;0.08 
+2026 Sep 22   44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.10 &plusmn;0.08 
+2026 Sep 28   44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.10 &plusmn;0.09 
+2026 Oct 4    44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.11 &plusmn;0.09 
+2026 Oct 10   44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.11 &plusmn;0.09 
+2026 Oct 16   44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.11 &plusmn;0.09 
+2026 Oct 21   44.58 &plusmn;0.07     +0.14 &plusmn;0.14     +0.11 &plusmn;0.09 
+2026 Oct 27   44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.11 &plusmn;0.09 
+2026 Nov 2    44.58 &plusmn;0.07     +0.14 &plusmn;0.15     +0.11 &plusmn;0.09 
+</pre>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+<b>Each night left out in turn and predicted from the others</b> (arcsec, observed minus predicted &plusmn; expected error; first station of each night). An error in the push mostly
+moves the object along one line on the sky; the last column is the miss off that line, the sharper test of a link.
+</p>
+<pre>
+    date  stn  object     along the motion   across          off the line
+ 9/15.71  E54  SO000CR          -1 &plusmn;26          -2 &plusmn;7         -1.2 &plusmn;2.3  
+ 9/17.03  R43  SE000C5         +18 &plusmn;28         +12 &plusmn;26        -2.7 &plusmn;11.9 
+ 10/8.35  I41  ZTF10Gh        -107 &plusmn;86         -29 &plusmn;24        +1.1 &plusmn;3.7  
+ 11/3.42  I41  ZTF10HK       +2738 &plusmn;1753      +330 &plusmn;208       -8.3 &plusmn;14.5 
+</pre>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+Over all station visits the misses are 0.95 (along), 0.99 (across) and 0.67 (off the line) times the expected error (rms), so the expected errors can be taken at face value.
+</p>
+<p style="font-family: sans-serif; font-size: 0.95em; max-width: 60em;">
+<b>How the nights were linked</b>: starting from the longest night, 9/15, with a push of 44 m&sup2;/kg straight from the Sun; nearest night first, each predicted before it was added, with a looser
+model (a random walk of 0.8 m&sup2;/kg per &radic;day). The first step holds the starting push fixed, so it can miss by more than its expected error.
+</p>
+<pre>
+    date  stn  object     gap      along the motion   across
+ 9/17.03  R43  SE000C5    1.3 d     +20992 &plusmn;39595    +6714 &plusmn;7640 
+ 10/8.35  I41  ZTF10Gh   21.3 d       +128 &plusmn;2044      +103 &plusmn;1450 
+ 11/3.42  I41  ZTF10HK   26.1 d      +5053 &plusmn;8621      +710 &plusmn;1632 
+</pre>
+<!-- /hamfit -->
 <hr>
 <p style="font-family: sans-serif; font-size: 0.9em;">
   <a href="https://www.projectpluto.com/neocp2/mpecs/SO000CR.htm" target="_blank" rel="noopener">Bill Gray&rsquo;s pseudo-MPEC for SO000CR &rarr;</a><br>
+  <a href="https://www.projectpluto.com/neocp2/mpecs/SE000C5.htm" target="_blank" rel="noopener">Bill Gray&rsquo;s pseudo-MPEC for SE000C5 &rarr;</a><br>
+  <a href="https://www.projectpluto.com/neocp2/mpecs/SE000C6.htm" target="_blank" rel="noopener">Bill Gray&rsquo;s pseudo-MPEC for SE000C6 &rarr;</a><br>
+  <a href="https://www.projectpluto.com/neocp2/mpecs/ZTF10Gh.htm" target="_blank" rel="noopener">Bill Gray&rsquo;s pseudo-MPEC for ZTF10Gh &rarr;</a><br>
+  <a href="https://www.projectpluto.com/neocp2/mpecs/ZTF10HK.htm" target="_blank" rel="noopener">Bill Gray&rsquo;s pseudo-MPEC for ZTF10HK &rarr;</a><br>
   <a href="../index.html">&larr; back to NEOCP artsat catalog</a>
 </p>
 </body></html>
